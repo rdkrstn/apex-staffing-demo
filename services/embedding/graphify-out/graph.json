@@ -1,0 +1,1165 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "__init__.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "init",
+      "community": 8,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "main.py",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "main",
+      "community": 3,
+      "norm_label": "main.py"
+    },
+    {
+      "label": "lifespan()",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "main_lifespan",
+      "community": 3,
+      "norm_label": "lifespan()"
+    },
+    {
+      "label": "FastAPI",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "fastapi",
+      "community": 3,
+      "norm_label": "fastapi"
+    },
+    {
+      "label": "health()",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": "L51",
+      "_origin": "ast",
+      "id": "main_health",
+      "community": 3,
+      "norm_label": "health()"
+    },
+    {
+      "label": "FastAPI app for the embedding service (port 8003).  On startup: ensure Qdrant co",
+      "file_type": "rationale",
+      "source_file": "main.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "main_rationale_1",
+      "community": 3,
+      "norm_label": "fastapi app for the embedding service (port 8003).  on startup: ensure qdrant co"
+    },
+    {
+      "label": "models.py",
+      "file_type": "code",
+      "source_file": "models.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "models",
+      "community": 5,
+      "norm_label": "models.py"
+    },
+    {
+      "label": "SignalMessage",
+      "file_type": "code",
+      "source_file": "models.py",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "models_signalmessage",
+      "community": 5,
+      "norm_label": "signalmessage"
+    },
+    {
+      "label": "BaseModel",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "basemodel",
+      "community": 5,
+      "norm_label": "basemodel"
+    },
+    {
+      "label": "Pydantic v2 model for a signal message read from the Redis `signals` stream.",
+      "file_type": "rationale",
+      "source_file": "models.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "models_rationale_1",
+      "community": 5,
+      "norm_label": "pydantic v2 model for a signal message read from the redis `signals` stream."
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_init",
+      "community": 9,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "conftest.py",
+      "file_type": "code",
+      "source_file": "tests/conftest.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_conftest",
+      "community": 7,
+      "norm_label": "conftest.py"
+    },
+    {
+      "label": "Make `packages.db` and `services.embedding` importable when running pytest local",
+      "file_type": "rationale",
+      "source_file": "tests/conftest.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_conftest_rationale_1",
+      "community": 7,
+      "norm_label": "make `packages.db` and `services.embedding` importable when running pytest local"
+    },
+    {
+      "label": "test_main.py",
+      "file_type": "code",
+      "source_file": "tests/test_main.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_test_main",
+      "community": 6,
+      "norm_label": "test_main.py"
+    },
+    {
+      "label": "test_health_endpoint()",
+      "file_type": "code",
+      "source_file": "tests/test_main.py",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "tests_test_main_test_health_endpoint",
+      "community": 6,
+      "norm_label": "test_health_endpoint()"
+    },
+    {
+      "label": "TDD red-green-refactor for the embedding FastAPI app.  The lifespan touches real",
+      "file_type": "rationale",
+      "source_file": "tests/test_main.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_test_main_rationale_1",
+      "community": 6,
+      "norm_label": "tdd red-green-refactor for the embedding fastapi app.  the lifespan touches real"
+    },
+    {
+      "label": "GET /health -> 200 {\"status\":\"ok\",\"service\":\"embedding\"}.",
+      "file_type": "rationale",
+      "source_file": "tests/test_main.py",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "tests_test_main_rationale_13",
+      "community": 6,
+      "norm_label": "get /health -> 200 {\"status\":\"ok\",\"service\":\"embedding\"}."
+    },
+    {
+      "label": "test_worker.py",
+      "file_type": "code",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_test_worker",
+      "community": 1,
+      "norm_label": "test_worker.py"
+    },
+    {
+      "label": "_fake_embed()",
+      "file_type": "code",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "tests_test_worker_fake_embed",
+      "community": 1,
+      "norm_label": "_fake_embed()"
+    },
+    {
+      "label": "_fake_message()",
+      "file_type": "code",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "tests_test_worker_fake_message",
+      "community": 1,
+      "norm_label": "_fake_message()"
+    },
+    {
+      "label": "test_process_message_upserts_1536_dim_vector_with_payload_and_returns_stable_id()",
+      "file_type": "code",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "tests_test_worker_test_process_message_upserts_1536_dim_vector_with_payload_and_returns_stable_id",
+      "community": 0,
+      "norm_label": "test_process_message_upserts_1536_dim_vector_with_payload_and_returns_stable_id()"
+    },
+    {
+      "label": "test_process_message_idempotent_same_signal_yields_same_point_id()",
+      "file_type": "code",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L65",
+      "_origin": "ast",
+      "id": "tests_test_worker_test_process_message_idempotent_same_signal_yields_same_point_id",
+      "community": 0,
+      "norm_label": "test_process_message_idempotent_same_signal_yields_same_point_id()"
+    },
+    {
+      "label": "test_process_message_rejects_wrong_dim_vector()",
+      "file_type": "code",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L73",
+      "_origin": "ast",
+      "id": "tests_test_worker_test_process_message_rejects_wrong_dim_vector",
+      "community": 0,
+      "norm_label": "test_process_message_rejects_wrong_dim_vector()"
+    },
+    {
+      "label": "test_process_batch_reads_embeds_upserts_and_acks_one_message()",
+      "file_type": "code",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L90",
+      "_origin": "ast",
+      "id": "tests_test_worker_test_process_batch_reads_embeds_upserts_and_acks_one_message",
+      "community": 1,
+      "norm_label": "test_process_batch_reads_embeds_upserts_and_acks_one_message()"
+    },
+    {
+      "label": "test_process_batch_returns_zero_when_stream_empty()",
+      "file_type": "code",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L116",
+      "_origin": "ast",
+      "id": "tests_test_worker_test_process_batch_returns_zero_when_stream_empty",
+      "community": 4,
+      "norm_label": "test_process_batch_returns_zero_when_stream_empty()"
+    },
+    {
+      "label": "test_process_batch_skips_ack_and_continues_when_embed_fails()",
+      "file_type": "code",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L128",
+      "_origin": "ast",
+      "id": "tests_test_worker_test_process_batch_skips_ack_and_continues_when_embed_fails",
+      "community": 4,
+      "norm_label": "test_process_batch_skips_ack_and_continues_when_embed_fails()"
+    },
+    {
+      "label": "test_ensure_group_creates_group_and_ignores_busygroup()",
+      "file_type": "code",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L168",
+      "_origin": "ast",
+      "id": "tests_test_worker_test_ensure_group_creates_group_and_ignores_busygroup",
+      "community": 1,
+      "norm_label": "test_ensure_group_creates_group_and_ignores_busygroup()"
+    },
+    {
+      "label": "ResponseError",
+      "file_type": "code",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L189",
+      "_origin": "ast",
+      "id": "tests_test_worker_responseerror",
+      "community": 1,
+      "norm_label": "responseerror"
+    },
+    {
+      "label": "Exception",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "exception",
+      "community": 1,
+      "norm_label": "exception"
+    },
+    {
+      "label": "test_worker_loop_processes_one_batch_then_stops()",
+      "file_type": "code",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L198",
+      "_origin": "ast",
+      "id": "tests_test_worker_test_worker_loop_processes_one_batch_then_stops",
+      "community": 2,
+      "norm_label": "test_worker_loop_processes_one_batch_then_stops()"
+    },
+    {
+      "label": "TDD red-green-refactor for the embedding worker.  All externals are mocked: embe",
+      "file_type": "rationale",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_test_worker_rationale_1",
+      "community": 1,
+      "norm_label": "tdd red-green-refactor for the embedding worker.  all externals are mocked: embe"
+    },
+    {
+      "label": "One XREADGROUP response entry: [(stream, [(msg_id, {field: value})])].",
+      "file_type": "rationale",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "tests_test_worker_rationale_24",
+      "community": 1,
+      "norm_label": "one xreadgroup response entry: [(stream, [(msg_id, {field: value})])]."
+    },
+    {
+      "label": "If embed raises, the message is NOT acked (so it can be redelivered) but batch c",
+      "file_type": "rationale",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L129",
+      "_origin": "ast",
+      "id": "tests_test_worker_rationale_129",
+      "community": 4,
+      "norm_label": "if embed raises, the message is not acked (so it can be redelivered) but batch c"
+    },
+    {
+      "label": "Drive worker_loop for exactly one batch: process_batch side-effect sets stop_eve",
+      "file_type": "rationale",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L199",
+      "_origin": "ast",
+      "id": "tests_test_worker_rationale_199",
+      "community": 2,
+      "norm_label": "drive worker_loop for exactly one batch: process_batch side-effect sets stop_eve"
+    },
+    {
+      "label": "worker.py",
+      "file_type": "code",
+      "source_file": "worker.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "worker",
+      "community": 0,
+      "norm_label": "worker.py"
+    },
+    {
+      "label": "_point_id()",
+      "file_type": "code",
+      "source_file": "worker.py",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "worker_point_id",
+      "community": 0,
+      "norm_label": "_point_id()"
+    },
+    {
+      "label": "_decode_field()",
+      "file_type": "code",
+      "source_file": "worker.py",
+      "source_location": "L35",
+      "_origin": "ast",
+      "id": "worker_decode_field",
+      "community": 0,
+      "norm_label": "_decode_field()"
+    },
+    {
+      "label": "ensure_group()",
+      "file_type": "code",
+      "source_file": "worker.py",
+      "source_location": "L47",
+      "_origin": "ast",
+      "id": "worker_ensure_group",
+      "community": 2,
+      "norm_label": "ensure_group()"
+    },
+    {
+      "label": "Any",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "any",
+      "community": 2,
+      "norm_label": "any"
+    },
+    {
+      "label": "process_message()",
+      "file_type": "code",
+      "source_file": "worker.py",
+      "source_location": "L57",
+      "_origin": "ast",
+      "id": "worker_process_message",
+      "community": 0,
+      "norm_label": "process_message()"
+    },
+    {
+      "label": "process_batch()",
+      "file_type": "code",
+      "source_file": "worker.py",
+      "source_location": "L97",
+      "_origin": "ast",
+      "id": "worker_process_batch",
+      "community": 4,
+      "norm_label": "process_batch()"
+    },
+    {
+      "label": "worker_loop()",
+      "file_type": "code",
+      "source_file": "worker.py",
+      "source_location": "L128",
+      "_origin": "ast",
+      "id": "worker_worker_loop",
+      "community": 2,
+      "norm_label": "worker_loop()"
+    },
+    {
+      "label": "Event",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "event",
+      "community": 2,
+      "norm_label": "event"
+    },
+    {
+      "label": "Stream consumer: Redis XREADGROUP -> embed_one -> Qdrant upsert -> XACK.  The wo",
+      "file_type": "rationale",
+      "source_file": "worker.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "worker_rationale_1",
+      "community": 0,
+      "norm_label": "stream consumer: redis xreadgroup -> embed_one -> qdrant upsert -> xack.  the wo"
+    },
+    {
+      "label": "Stable uuid5 so re-embedding the same signal is idempotent.",
+      "file_type": "rationale",
+      "source_file": "worker.py",
+      "source_location": "L31",
+      "_origin": "ast",
+      "id": "worker_rationale_31",
+      "community": 0,
+      "norm_label": "stable uuid5 so re-embedding the same signal is idempotent."
+    },
+    {
+      "label": "Read a field from an XREADGROUP message dict (decode_responses=True -> str keys)",
+      "file_type": "rationale",
+      "source_file": "worker.py",
+      "source_location": "L36",
+      "_origin": "ast",
+      "id": "worker_rationale_36",
+      "community": 0,
+      "norm_label": "read a field from an xreadgroup message dict (decode_responses=true -> str keys)"
+    },
+    {
+      "label": "Create the Redis consumer group on the `signals` stream if missing (idempotent).",
+      "file_type": "rationale",
+      "source_file": "worker.py",
+      "source_location": "L48",
+      "_origin": "ast",
+      "id": "worker_rationale_48",
+      "community": 2,
+      "norm_label": "create the redis consumer group on the `signals` stream if missing (idempotent)."
+    },
+    {
+      "label": "Embed one signal and upsert it into Qdrant. Returns the Qdrant point id.",
+      "file_type": "rationale",
+      "source_file": "worker.py",
+      "source_location": "L64",
+      "_origin": "ast",
+      "id": "worker_rationale_64",
+      "community": 0,
+      "norm_label": "embed one signal and upsert it into qdrant. returns the qdrant point id."
+    },
+    {
+      "label": "One XREADGROUP cycle: read up to COUNT messages, embed+upsert+ack each. Returns",
+      "file_type": "rationale",
+      "source_file": "worker.py",
+      "source_location": "L103",
+      "_origin": "ast",
+      "id": "worker_rationale_103",
+      "community": 4,
+      "norm_label": "one xreadgroup cycle: read up to count messages, embed+upsert+ack each. returns"
+    },
+    {
+      "label": "Long-running consumer loop. Exits cleanly when stop_event is set or task is canc",
+      "file_type": "rationale",
+      "source_file": "worker.py",
+      "source_location": "L135",
+      "_origin": "ast",
+      "id": "worker_rationale_135",
+      "community": 2,
+      "norm_label": "long-running consumer loop. exits cleanly when stop_event is set or task is canc"
+    }
+  ],
+  "links": [
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "main",
+      "target": "fastapi",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "main",
+      "target": "main_health",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "main",
+      "target": "main_lifespan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "main_rationale_1",
+      "target": "main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "main_lifespan",
+      "target": "fastapi",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "main.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "main_lifespan",
+      "target": "worker_ensure_group"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "main.py",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "main_lifespan",
+      "target": "worker_worker_loop"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "models.py",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "models",
+      "target": "models_signalmessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "models.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "models_rationale_1",
+      "target": "models",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "models.py",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "models_signalmessage",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "worker.py",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "worker_process_message",
+      "target": "models_signalmessage"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/conftest.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_conftest_rationale_1",
+      "target": "tests_conftest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_main.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "tests_test_main",
+      "target": "tests_test_main_test_health_endpoint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_main.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_test_main_rationale_1",
+      "target": "tests_test_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_main.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "tests_test_main_rationale_13",
+      "target": "tests_test_main_test_health_endpoint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "tests_test_worker",
+      "target": "tests_test_worker_fake_embed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "tests_test_worker",
+      "target": "tests_test_worker_fake_message",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L189",
+      "weight": 1.0,
+      "source": "tests_test_worker",
+      "target": "tests_test_worker_responseerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L168",
+      "weight": 1.0,
+      "source": "tests_test_worker",
+      "target": "tests_test_worker_test_ensure_group_creates_group_and_ignores_busygroup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L90",
+      "weight": 1.0,
+      "source": "tests_test_worker",
+      "target": "tests_test_worker_test_process_batch_reads_embeds_upserts_and_acks_one_message",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L116",
+      "weight": 1.0,
+      "source": "tests_test_worker",
+      "target": "tests_test_worker_test_process_batch_returns_zero_when_stream_empty",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L128",
+      "weight": 1.0,
+      "source": "tests_test_worker",
+      "target": "tests_test_worker_test_process_batch_skips_ack_and_continues_when_embed_fails",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "tests_test_worker",
+      "target": "tests_test_worker_test_process_message_idempotent_same_signal_yields_same_point_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "tests_test_worker",
+      "target": "tests_test_worker_test_process_message_rejects_wrong_dim_vector",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "tests_test_worker",
+      "target": "tests_test_worker_test_process_message_upserts_1536_dim_vector_with_payload_and_returns_stable_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L198",
+      "weight": 1.0,
+      "source": "tests_test_worker",
+      "target": "tests_test_worker_test_worker_loop_processes_one_batch_then_stops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_test_worker_rationale_1",
+      "target": "tests_test_worker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "tests_test_worker_rationale_24",
+      "target": "tests_test_worker_fake_message",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L92",
+      "weight": 1.0,
+      "source": "tests_test_worker_test_process_batch_reads_embeds_upserts_and_acks_one_message",
+      "target": "tests_test_worker_fake_message",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_worker.py",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "tests_test_worker_test_process_message_upserts_1536_dim_vector_with_payload_and_returns_stable_id",
+      "target": "worker_point_id"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_worker.py",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "tests_test_worker_test_process_message_upserts_1536_dim_vector_with_payload_and_returns_stable_id",
+      "target": "worker_process_message"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_worker.py",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "tests_test_worker_test_process_message_idempotent_same_signal_yields_same_point_id",
+      "target": "worker_process_message"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_worker.py",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "tests_test_worker_test_process_message_rejects_wrong_dim_vector",
+      "target": "worker_process_message"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_worker.py",
+      "source_location": "L95",
+      "weight": 1.0,
+      "source": "tests_test_worker_test_process_batch_reads_embeds_upserts_and_acks_one_message",
+      "target": "worker_process_batch"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_worker.py",
+      "source_location": "L121",
+      "weight": 1.0,
+      "source": "tests_test_worker_test_process_batch_returns_zero_when_stream_empty",
+      "target": "worker_process_batch"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L129",
+      "weight": 1.0,
+      "source": "tests_test_worker_rationale_129",
+      "target": "tests_test_worker_test_process_batch_skips_ack_and_continues_when_embed_fails",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_worker.py",
+      "source_location": "L152",
+      "weight": 1.0,
+      "source": "tests_test_worker_test_process_batch_skips_ack_and_continues_when_embed_fails",
+      "target": "worker_process_batch"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L180",
+      "weight": 1.0,
+      "source": "tests_test_worker_test_ensure_group_creates_group_and_ignores_busygroup",
+      "target": "tests_test_worker_responseerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L189",
+      "weight": 1.0,
+      "source": "tests_test_worker_responseerror",
+      "target": "exception",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_worker.py",
+      "source_location": "L199",
+      "weight": 1.0,
+      "source": "tests_test_worker_rationale_199",
+      "target": "tests_test_worker_test_worker_loop_processes_one_batch_then_stops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_worker.py",
+      "source_location": "L213",
+      "weight": 1.0,
+      "source": "tests_test_worker_test_worker_loop_processes_one_batch_then_stops",
+      "target": "worker_worker_loop"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "worker",
+      "target": "worker_decode_field",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "worker",
+      "target": "worker_ensure_group",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "worker",
+      "target": "worker_point_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "worker",
+      "target": "worker_process_batch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "worker",
+      "target": "worker_process_message",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L128",
+      "weight": 1.0,
+      "source": "worker",
+      "target": "worker_worker_loop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "worker_rationale_1",
+      "target": "worker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "worker_process_message",
+      "target": "worker_point_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "worker_rationale_31",
+      "target": "worker_point_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "worker_process_message",
+      "target": "worker_decode_field",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "worker_rationale_36",
+      "target": "worker_decode_field",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "worker_ensure_group",
+      "target": "any",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "worker_rationale_48",
+      "target": "worker_ensure_group",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L140",
+      "weight": 1.0,
+      "source": "worker_worker_loop",
+      "target": "worker_ensure_group",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "worker_process_batch",
+      "target": "any",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "worker_process_message",
+      "target": "any",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L128",
+      "weight": 1.0,
+      "source": "worker_worker_loop",
+      "target": "any",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L117",
+      "weight": 1.0,
+      "source": "worker_process_batch",
+      "target": "worker_process_message",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "worker_rationale_64",
+      "target": "worker_process_message",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L103",
+      "weight": 1.0,
+      "source": "worker_rationale_103",
+      "target": "worker_process_batch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L135",
+      "weight": 1.0,
+      "source": "worker_rationale_135",
+      "target": "worker_worker_loop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "worker.py",
+      "source_location": "L128",
+      "weight": 1.0,
+      "source": "worker_worker_loop",
+      "target": "event",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "ee36e6bb79802cb9110094ea078a7034e1a4c2e5"
+}

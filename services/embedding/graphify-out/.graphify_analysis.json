@@ -1,0 +1,199 @@
+{
+  "communities": {
+    "0": [
+      "tests_test_worker_test_process_message_idempotent_same_signal_yields_same_point_id",
+      "tests_test_worker_test_process_message_rejects_wrong_dim_vector",
+      "tests_test_worker_test_process_message_upserts_1536_dim_vector_with_payload_and_returns_stable_id",
+      "worker",
+      "worker_decode_field",
+      "worker_point_id",
+      "worker_process_message",
+      "worker_rationale_1",
+      "worker_rationale_31",
+      "worker_rationale_36",
+      "worker_rationale_64"
+    ],
+    "1": [
+      "exception",
+      "tests_test_worker",
+      "tests_test_worker_fake_embed",
+      "tests_test_worker_fake_message",
+      "tests_test_worker_rationale_1",
+      "tests_test_worker_rationale_24",
+      "tests_test_worker_responseerror",
+      "tests_test_worker_test_ensure_group_creates_group_and_ignores_busygroup",
+      "tests_test_worker_test_process_batch_reads_embeds_upserts_and_acks_one_message"
+    ],
+    "2": [
+      "any",
+      "event",
+      "tests_test_worker_rationale_199",
+      "tests_test_worker_test_worker_loop_processes_one_batch_then_stops",
+      "worker_ensure_group",
+      "worker_rationale_135",
+      "worker_rationale_48",
+      "worker_worker_loop"
+    ],
+    "3": [
+      "fastapi",
+      "main",
+      "main_health",
+      "main_lifespan",
+      "main_rationale_1"
+    ],
+    "4": [
+      "tests_test_worker_rationale_129",
+      "tests_test_worker_test_process_batch_returns_zero_when_stream_empty",
+      "tests_test_worker_test_process_batch_skips_ack_and_continues_when_embed_fails",
+      "worker_process_batch",
+      "worker_rationale_103"
+    ],
+    "5": [
+      "basemodel",
+      "models",
+      "models_rationale_1",
+      "models_signalmessage"
+    ],
+    "6": [
+      "tests_test_main",
+      "tests_test_main_rationale_1",
+      "tests_test_main_rationale_13",
+      "tests_test_main_test_health_endpoint"
+    ],
+    "7": [
+      "tests_conftest",
+      "tests_conftest_rationale_1"
+    ],
+    "8": [
+      "init"
+    ],
+    "9": [
+      "tests_init"
+    ]
+  },
+  "cohesion": {
+    "0": 0.23636363636363636,
+    "1": 0.2777777777777778,
+    "2": 0.2857142857142857,
+    "3": 0.5,
+    "4": 0.4,
+    "5": 0.5,
+    "6": 0.5,
+    "7": 1.0,
+    "8": 1.0,
+    "9": 1.0
+  },
+  "gods": [
+    {
+      "id": "worker_process_message",
+      "label": "process_message()",
+      "degree": 10
+    },
+    {
+      "id": "worker_process_batch",
+      "label": "process_batch()",
+      "degree": 7
+    },
+    {
+      "id": "worker_worker_loop",
+      "label": "worker_loop()",
+      "degree": 7
+    },
+    {
+      "id": "worker_ensure_group",
+      "label": "ensure_group()",
+      "degree": 5
+    },
+    {
+      "id": "main_lifespan",
+      "label": "lifespan()",
+      "degree": 4
+    },
+    {
+      "id": "worker_point_id",
+      "label": "_point_id()",
+      "degree": 4
+    },
+    {
+      "id": "models_signalmessage",
+      "label": "SignalMessage",
+      "degree": 3
+    },
+    {
+      "id": "tests_test_worker_fake_message",
+      "label": "_fake_message()",
+      "degree": 3
+    },
+    {
+      "id": "tests_test_worker_test_process_message_upserts_1536_dim_vector_with_payload_and_returns_stable_id",
+      "label": "test_process_message_upserts_1536_dim_vector_with_payload_and_returns_stable_id()",
+      "degree": 3
+    },
+    {
+      "id": "tests_test_worker_test_process_batch_reads_embeds_upserts_and_acks_one_message",
+      "label": "test_process_batch_reads_embeds_upserts_and_acks_one_message()",
+      "degree": 3
+    }
+  ],
+  "surprises": [
+    {
+      "source": "lifespan()",
+      "target": "ensure_group()",
+      "source_files": [
+        "main.py",
+        "worker.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "lifespan()",
+      "target": "worker_loop()",
+      "source_files": [
+        "main.py",
+        "worker.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "process_message()",
+      "target": "SignalMessage",
+      "source_files": [
+        "worker.py",
+        "models.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "test_process_message_idempotent_same_signal_yields_same_point_id()",
+      "target": "process_message()",
+      "source_files": [
+        "tests/test_worker.py",
+        "worker.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `test_process_message_idempotent_same_signal_yields_same_point_id()` unexpectedly reaches hub `process_message()`"
+    },
+    {
+      "source": "test_process_message_rejects_wrong_dim_vector()",
+      "target": "process_message()",
+      "source_files": [
+        "tests/test_worker.py",
+        "worker.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `test_process_message_rejects_wrong_dim_vector()` unexpectedly reaches hub `process_message()`"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}
