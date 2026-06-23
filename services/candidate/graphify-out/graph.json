@@ -1,0 +1,1440 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "__init__.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "init",
+      "community": 12,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "main.py",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "main",
+      "community": 5,
+      "norm_label": "main.py"
+    },
+    {
+      "label": "lifespan()",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "main_lifespan",
+      "community": 5,
+      "norm_label": "lifespan()"
+    },
+    {
+      "label": "FastAPI",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "fastapi",
+      "community": 5,
+      "norm_label": "fastapi"
+    },
+    {
+      "label": "health()",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": "L35",
+      "_origin": "ast",
+      "id": "main_health",
+      "community": 5,
+      "norm_label": "health()"
+    },
+    {
+      "label": "FastAPI app for the candidate service (port 8001).  On startup the shared `init_",
+      "file_type": "rationale",
+      "source_file": "main.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "main_rationale_1",
+      "community": 5,
+      "norm_label": "fastapi app for the candidate service (port 8001).  on startup the shared `init_"
+    },
+    {
+      "label": "models.py",
+      "file_type": "code",
+      "source_file": "models.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "models",
+      "community": 0,
+      "norm_label": "models.py"
+    },
+    {
+      "label": "CandidateUpsertRequest",
+      "file_type": "code",
+      "source_file": "models.py",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "models_candidateupsertrequest",
+      "community": 0,
+      "norm_label": "candidateupsertrequest"
+    },
+    {
+      "label": "BaseModel",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "basemodel",
+      "community": 0,
+      "norm_label": "basemodel"
+    },
+    {
+      "label": "CandidateResponse",
+      "file_type": "code",
+      "source_file": "models.py",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "models_candidateresponse",
+      "community": 0,
+      "norm_label": "candidateresponse"
+    },
+    {
+      "label": "SignalRequest",
+      "file_type": "code",
+      "source_file": "models.py",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "models_signalrequest",
+      "community": 0,
+      "norm_label": "signalrequest"
+    },
+    {
+      "label": "SignalResponse",
+      "file_type": "code",
+      "source_file": "models.py",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "models_signalresponse",
+      "community": 0,
+      "norm_label": "signalresponse"
+    },
+    {
+      "label": "SignalOut",
+      "file_type": "code",
+      "source_file": "models.py",
+      "source_location": "L29",
+      "_origin": "ast",
+      "id": "models_signalout",
+      "community": 0,
+      "norm_label": "signalout"
+    },
+    {
+      "label": "CandidateDetailResponse",
+      "file_type": "code",
+      "source_file": "models.py",
+      "source_location": "L36",
+      "_origin": "ast",
+      "id": "models_candidatedetailresponse",
+      "community": 0,
+      "norm_label": "candidatedetailresponse"
+    },
+    {
+      "label": "Pydantic v2 request/response models for the candidate service.",
+      "file_type": "rationale",
+      "source_file": "models.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "models_rationale_1",
+      "community": 0,
+      "norm_label": "pydantic v2 request/response models for the candidate service."
+    },
+    {
+      "label": "repository.py",
+      "file_type": "code",
+      "source_file": "repository.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "repository",
+      "community": 1,
+      "norm_label": "repository.py"
+    },
+    {
+      "label": "upsert_candidate()",
+      "file_type": "code",
+      "source_file": "repository.py",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "repository_upsert_candidate",
+      "community": 1,
+      "norm_label": "upsert_candidate()"
+    },
+    {
+      "label": "get_candidate()",
+      "file_type": "code",
+      "source_file": "repository.py",
+      "source_location": "L36",
+      "_origin": "ast",
+      "id": "repository_get_candidate",
+      "community": 1,
+      "norm_label": "get_candidate()"
+    },
+    {
+      "label": "list_signals()",
+      "file_type": "code",
+      "source_file": "repository.py",
+      "source_location": "L45",
+      "_origin": "ast",
+      "id": "repository_list_signals",
+      "community": 1,
+      "norm_label": "list_signals()"
+    },
+    {
+      "label": "Any",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "any",
+      "community": 1,
+      "norm_label": "any"
+    },
+    {
+      "label": "add_signal()",
+      "file_type": "code",
+      "source_file": "repository.py",
+      "source_location": "L55",
+      "_origin": "ast",
+      "id": "repository_add_signal",
+      "community": 1,
+      "norm_label": "add_signal()"
+    },
+    {
+      "label": "Postgres persistence layer for candidates and signals.  All SQL is parameterized",
+      "file_type": "rationale",
+      "source_file": "repository.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "repository_rationale_1",
+      "community": 1,
+      "norm_label": "postgres persistence layer for candidates and signals.  all sql is parameterized"
+    },
+    {
+      "label": "Idempotent insert-or-update. Returns (candidate_id, name, role_target, was_inser",
+      "file_type": "rationale",
+      "source_file": "repository.py",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "repository_rationale_16",
+      "community": 1,
+      "norm_label": "idempotent insert-or-update. returns (candidate_id, name, role_target, was_inser"
+    },
+    {
+      "label": "Insert a signal row in the same transaction as the candidate existence check.",
+      "file_type": "rationale",
+      "source_file": "repository.py",
+      "source_location": "L56",
+      "_origin": "ast",
+      "id": "repository_rationale_56",
+      "community": 1,
+      "norm_label": "insert a signal row in the same transaction as the candidate existence check."
+    },
+    {
+      "label": "router.py",
+      "file_type": "code",
+      "source_file": "router.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "router",
+      "community": 0,
+      "norm_label": "router.py"
+    },
+    {
+      "label": "upsert_candidate()",
+      "file_type": "code",
+      "source_file": "router.py",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "router_upsert_candidate",
+      "community": 0,
+      "norm_label": "upsert_candidate()"
+    },
+    {
+      "label": "Response",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "response",
+      "community": 0,
+      "norm_label": "response"
+    },
+    {
+      "label": "get_candidate()",
+      "file_type": "code",
+      "source_file": "router.py",
+      "source_location": "L36",
+      "_origin": "ast",
+      "id": "router_get_candidate",
+      "community": 0,
+      "norm_label": "get_candidate()"
+    },
+    {
+      "label": "add_signal()",
+      "file_type": "code",
+      "source_file": "router.py",
+      "source_location": "L57",
+      "_origin": "ast",
+      "id": "router_add_signal",
+      "community": 0,
+      "norm_label": "add_signal()"
+    },
+    {
+      "label": "Candidate service HTTP endpoints (port 8001).",
+      "file_type": "rationale",
+      "source_file": "router.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "router_rationale_1",
+      "community": 0,
+      "norm_label": "candidate service http endpoints (port 8001)."
+    },
+    {
+      "label": "Idempotent upsert. 201 on fresh insert, 200 on update.",
+      "file_type": "rationale",
+      "source_file": "router.py",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "router_rationale_26",
+      "community": 0,
+      "norm_label": "idempotent upsert. 201 on fresh insert, 200 on update."
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_init",
+      "community": 13,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "conftest.py",
+      "file_type": "code",
+      "source_file": "tests/conftest.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_conftest",
+      "community": 6,
+      "norm_label": "conftest.py"
+    },
+    {
+      "label": "Make `packages.db` and `services.candidate` importable when running pytest local",
+      "file_type": "rationale",
+      "source_file": "tests/conftest.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_conftest_rationale_1",
+      "community": 6,
+      "norm_label": "make `packages.db` and `services.candidate` importable when running pytest local"
+    },
+    {
+      "label": "test_router.py",
+      "file_type": "code",
+      "source_file": "tests/test_router.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_test_router",
+      "community": 2,
+      "norm_label": "test_router.py"
+    },
+    {
+      "label": "FakeCursor",
+      "file_type": "code",
+      "source_file": "tests/test_router.py",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "tests_test_router_fakecursor",
+      "community": 3,
+      "norm_label": "fakecursor"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "tests/test_router.py",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "tests_test_router_fakecursor_init",
+      "community": 3,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".execute()",
+      "file_type": "code",
+      "source_file": "tests/test_router.py",
+      "source_location": "L29",
+      "_origin": "ast",
+      "id": "tests_test_router_fakecursor_execute",
+      "community": 3,
+      "norm_label": ".execute()"
+    },
+    {
+      "label": ".fetchone()",
+      "file_type": "code",
+      "source_file": "tests/test_router.py",
+      "source_location": "L32",
+      "_origin": "ast",
+      "id": "tests_test_router_fakecursor_fetchone",
+      "community": 3,
+      "norm_label": ".fetchone()"
+    },
+    {
+      "label": ".fetchall()",
+      "file_type": "code",
+      "source_file": "tests/test_router.py",
+      "source_location": "L38",
+      "_origin": "ast",
+      "id": "tests_test_router_fakecursor_fetchall",
+      "community": 3,
+      "norm_label": ".fetchall()"
+    },
+    {
+      "label": "make_fake_connect()",
+      "file_type": "code",
+      "source_file": "tests/test_router.py",
+      "source_location": "L42",
+      "_origin": "ast",
+      "id": "tests_test_router_make_fake_connect",
+      "community": 4,
+      "norm_label": "make_fake_connect()"
+    },
+    {
+      "label": "client()",
+      "file_type": "code",
+      "source_file": "tests/test_router.py",
+      "source_location": "L65",
+      "_origin": "ast",
+      "id": "tests_test_router_client",
+      "community": 2,
+      "norm_label": "client()"
+    },
+    {
+      "label": "test_upsert_candidate_insert_returns_201()",
+      "file_type": "code",
+      "source_file": "tests/test_router.py",
+      "source_location": "L75",
+      "_origin": "ast",
+      "id": "tests_test_router_test_upsert_candidate_insert_returns_201",
+      "community": 2,
+      "norm_label": "test_upsert_candidate_insert_returns_201()"
+    },
+    {
+      "label": "test_upsert_candidate_update_returns_200()",
+      "file_type": "code",
+      "source_file": "tests/test_router.py",
+      "source_location": "L92",
+      "_origin": "ast",
+      "id": "tests_test_router_test_upsert_candidate_update_returns_200",
+      "community": 11,
+      "norm_label": "test_upsert_candidate_update_returns_200()"
+    },
+    {
+      "label": "test_upsert_candidate_missing_id_returns_422()",
+      "file_type": "code",
+      "source_file": "tests/test_router.py",
+      "source_location": "L105",
+      "_origin": "ast",
+      "id": "tests_test_router_test_upsert_candidate_missing_id_returns_422",
+      "community": 7,
+      "norm_label": "test_upsert_candidate_missing_id_returns_422()"
+    },
+    {
+      "label": "test_get_candidate_returns_candidate_and_signals()",
+      "file_type": "code",
+      "source_file": "tests/test_router.py",
+      "source_location": "L116",
+      "_origin": "ast",
+      "id": "tests_test_router_test_get_candidate_returns_candidate_and_signals",
+      "community": 8,
+      "norm_label": "test_get_candidate_returns_candidate_and_signals()"
+    },
+    {
+      "label": "test_get_candidate_404_when_missing()",
+      "file_type": "code",
+      "source_file": "tests/test_router.py",
+      "source_location": "L150",
+      "_origin": "ast",
+      "id": "tests_test_router_test_get_candidate_404_when_missing",
+      "community": 4,
+      "norm_label": "test_get_candidate_404_when_missing()"
+    },
+    {
+      "label": "test_add_signal_returns_201_with_id()",
+      "file_type": "code",
+      "source_file": "tests/test_router.py",
+      "source_location": "L169",
+      "_origin": "ast",
+      "id": "tests_test_router_test_add_signal_returns_201_with_id",
+      "community": 9,
+      "norm_label": "test_add_signal_returns_201_with_id()"
+    },
+    {
+      "label": "test_add_signal_404_when_candidate_missing()",
+      "file_type": "code",
+      "source_file": "tests/test_router.py",
+      "source_location": "L190",
+      "_origin": "ast",
+      "id": "tests_test_router_test_add_signal_404_when_candidate_missing",
+      "community": 4,
+      "norm_label": "test_add_signal_404_when_candidate_missing()"
+    },
+    {
+      "label": "test_add_signal_empty_raw_text_returns_422()",
+      "file_type": "code",
+      "source_file": "tests/test_router.py",
+      "source_location": "L206",
+      "_origin": "ast",
+      "id": "tests_test_router_test_add_signal_empty_raw_text_returns_422",
+      "community": 10,
+      "norm_label": "test_add_signal_empty_raw_text_returns_422()"
+    },
+    {
+      "label": "test_health_endpoint()",
+      "file_type": "code",
+      "source_file": "tests/test_router.py",
+      "source_location": "L217",
+      "_origin": "ast",
+      "id": "tests_test_router_test_health_endpoint",
+      "community": 2,
+      "norm_label": "test_health_endpoint()"
+    },
+    {
+      "label": "TDD red-green-refactor for the candidate service endpoints.  Postgres is mocked",
+      "file_type": "rationale",
+      "source_file": "tests/test_router.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_test_router_rationale_1",
+      "community": 2,
+      "norm_label": "tdd red-green-refactor for the candidate service endpoints.  postgres is mocked"
+    },
+    {
+      "label": "Minimal stand-in for a psycopg cursor. Records executed SQL + params.",
+      "file_type": "rationale",
+      "source_file": "tests/test_router.py",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "tests_test_router_rationale_19",
+      "community": 3,
+      "norm_label": "minimal stand-in for a psycopg cursor. records executed sql + params."
+    },
+    {
+      "label": "Build a fake `connect` contextmanager factory returning a FakeCursor.      Each",
+      "file_type": "rationale",
+      "source_file": "tests/test_router.py",
+      "source_location": "L43",
+      "_origin": "ast",
+      "id": "tests_test_router_rationale_43",
+      "community": 4,
+      "norm_label": "build a fake `connect` contextmanager factory returning a fakecursor.      each"
+    },
+    {
+      "label": "TestClient with the lifespan's init_schema() patched out (no live DB).",
+      "file_type": "rationale",
+      "source_file": "tests/test_router.py",
+      "source_location": "L66",
+      "_origin": "ast",
+      "id": "tests_test_router_rationale_66",
+      "community": 2,
+      "norm_label": "testclient with the lifespan's init_schema() patched out (no live db)."
+    },
+    {
+      "label": "Fresh candidate -> 201 with echoed fields; SQL uses ON CONFLICT + parameterized",
+      "file_type": "rationale",
+      "source_file": "tests/test_router.py",
+      "source_location": "L76",
+      "_origin": "ast",
+      "id": "tests_test_router_rationale_76",
+      "community": 2,
+      "norm_label": "fresh candidate -> 201 with echoed fields; sql uses on conflict + parameterized"
+    },
+    {
+      "label": "Existing candidate -> 200 (was_inserted False).",
+      "file_type": "rationale",
+      "source_file": "tests/test_router.py",
+      "source_location": "L93",
+      "_origin": "ast",
+      "id": "tests_test_router_rationale_93",
+      "community": 11,
+      "norm_label": "existing candidate -> 200 (was_inserted false)."
+    },
+    {
+      "label": "Missing candidate_id -> pydantic 422; no SQL executed.",
+      "file_type": "rationale",
+      "source_file": "tests/test_router.py",
+      "source_location": "L106",
+      "_origin": "ast",
+      "id": "tests_test_router_rationale_106",
+      "community": 7,
+      "norm_label": "missing candidate_id -> pydantic 422; no sql executed."
+    },
+    {
+      "label": "Found candidate -> 200 with candidate fields + ordered signals list.",
+      "file_type": "rationale",
+      "source_file": "tests/test_router.py",
+      "source_location": "L117",
+      "_origin": "ast",
+      "id": "tests_test_router_rationale_117",
+      "community": 8,
+      "norm_label": "found candidate -> 200 with candidate fields + ordered signals list."
+    },
+    {
+      "label": "No candidate row -> 404; list_signals never reached.",
+      "file_type": "rationale",
+      "source_file": "tests/test_router.py",
+      "source_location": "L151",
+      "_origin": "ast",
+      "id": "tests_test_router_rationale_151",
+      "community": 4,
+      "norm_label": "no candidate row -> 404; list_signals never reached."
+    },
+    {
+      "label": "Candidate exists -> insert signal -> 201 {\"id\": <bigint>}.",
+      "file_type": "rationale",
+      "source_file": "tests/test_router.py",
+      "source_location": "L170",
+      "_origin": "ast",
+      "id": "tests_test_router_rationale_170",
+      "community": 9,
+      "norm_label": "candidate exists -> insert signal -> 201 {\"id\": <bigint>}."
+    },
+    {
+      "label": "Candidate missing -> 404, no INSERT executed.",
+      "file_type": "rationale",
+      "source_file": "tests/test_router.py",
+      "source_location": "L191",
+      "_origin": "ast",
+      "id": "tests_test_router_rationale_191",
+      "community": 4,
+      "norm_label": "candidate missing -> 404, no insert executed."
+    },
+    {
+      "label": "Empty raw_text -> pydantic 422; no SQL executed.",
+      "file_type": "rationale",
+      "source_file": "tests/test_router.py",
+      "source_location": "L207",
+      "_origin": "ast",
+      "id": "tests_test_router_rationale_207",
+      "community": 10,
+      "norm_label": "empty raw_text -> pydantic 422; no sql executed."
+    },
+    {
+      "label": "GET /health -> 200 {\"status\":\"ok\",\"service\":\"candidate\"}.",
+      "file_type": "rationale",
+      "source_file": "tests/test_router.py",
+      "source_location": "L218",
+      "_origin": "ast",
+      "id": "tests_test_router_rationale_218",
+      "community": 2,
+      "norm_label": "get /health -> 200 {\"status\":\"ok\",\"service\":\"candidate\"}."
+    }
+  ],
+  "links": [
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "main",
+      "target": "fastapi",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "main",
+      "target": "main_health",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "main",
+      "target": "main_lifespan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "main_rationale_1",
+      "target": "main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "main_lifespan",
+      "target": "fastapi",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "router.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "router",
+      "target": "fastapi",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "models.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "models",
+      "target": "models_candidatedetailresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "models.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "models",
+      "target": "models_candidateresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "models.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "models",
+      "target": "models_candidateupsertrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "models.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "models",
+      "target": "models_signalout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "models.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "models",
+      "target": "models_signalrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "models.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "models",
+      "target": "models_signalresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "models.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "models_rationale_1",
+      "target": "models",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "models.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "models_candidateupsertrequest",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "router.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "router_upsert_candidate",
+      "target": "models_candidateupsertrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "models.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "models_candidatedetailresponse",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "models.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "models_candidateresponse",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "models.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "models_signalout",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "models.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "models_signalrequest",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "models.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "models_signalresponse",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "router.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "router_upsert_candidate",
+      "target": "models_candidateresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "router.py",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "router_add_signal",
+      "target": "models_signalrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "router.py",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "router_add_signal",
+      "target": "models_signalresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "router.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "router_get_candidate",
+      "target": "models_signalout"
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "router.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "router_get_candidate",
+      "target": "models_candidatedetailresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "repository.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "repository",
+      "target": "repository_add_signal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "repository.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "repository",
+      "target": "repository_get_candidate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "repository.py",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "repository",
+      "target": "repository_list_signals",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "repository.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "repository",
+      "target": "repository_upsert_candidate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "repository.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "repository_rationale_1",
+      "target": "repository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "repository.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "repository_rationale_16",
+      "target": "repository_upsert_candidate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "repository.py",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "repository_list_signals",
+      "target": "any",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "repository.py",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "repository_rationale_56",
+      "target": "repository_add_signal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "router.py",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "router",
+      "target": "router_add_signal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "router.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "router",
+      "target": "router_get_candidate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "router.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "router",
+      "target": "router_upsert_candidate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "router.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "router_rationale_1",
+      "target": "router",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "router.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "router_rationale_26",
+      "target": "router_upsert_candidate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "router.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "router_upsert_candidate",
+      "target": "response",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/conftest.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_conftest_rationale_1",
+      "target": "tests_conftest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "tests_test_router",
+      "target": "tests_test_router_client",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "tests_test_router",
+      "target": "tests_test_router_fakecursor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "tests_test_router",
+      "target": "tests_test_router_make_fake_connect",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L190",
+      "weight": 1.0,
+      "source": "tests_test_router",
+      "target": "tests_test_router_test_add_signal_404_when_candidate_missing",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L206",
+      "weight": 1.0,
+      "source": "tests_test_router",
+      "target": "tests_test_router_test_add_signal_empty_raw_text_returns_422",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L169",
+      "weight": 1.0,
+      "source": "tests_test_router",
+      "target": "tests_test_router_test_add_signal_returns_201_with_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L150",
+      "weight": 1.0,
+      "source": "tests_test_router",
+      "target": "tests_test_router_test_get_candidate_404_when_missing",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L116",
+      "weight": 1.0,
+      "source": "tests_test_router",
+      "target": "tests_test_router_test_get_candidate_returns_candidate_and_signals",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L217",
+      "weight": 1.0,
+      "source": "tests_test_router",
+      "target": "tests_test_router_test_health_endpoint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "tests_test_router",
+      "target": "tests_test_router_test_upsert_candidate_insert_returns_201",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L105",
+      "weight": 1.0,
+      "source": "tests_test_router",
+      "target": "tests_test_router_test_upsert_candidate_missing_id_returns_422",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L92",
+      "weight": 1.0,
+      "source": "tests_test_router",
+      "target": "tests_test_router_test_upsert_candidate_update_returns_200",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_test_router_rationale_1",
+      "target": "tests_test_router",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "tests_test_router_fakecursor",
+      "target": "tests_test_router_fakecursor_execute",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "tests_test_router_fakecursor",
+      "target": "tests_test_router_fakecursor_fetchall",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "tests_test_router_fakecursor",
+      "target": "tests_test_router_fakecursor_fetchone",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "tests_test_router_fakecursor",
+      "target": "tests_test_router_fakecursor_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "tests_test_router_rationale_19",
+      "target": "tests_test_router_fakecursor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "tests_test_router_rationale_43",
+      "target": "tests_test_router_make_fake_connect",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L192",
+      "weight": 1.0,
+      "source": "tests_test_router_test_add_signal_404_when_candidate_missing",
+      "target": "tests_test_router_make_fake_connect",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L208",
+      "weight": 1.0,
+      "source": "tests_test_router_test_add_signal_empty_raw_text_returns_422",
+      "target": "tests_test_router_make_fake_connect",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L172",
+      "weight": 1.0,
+      "source": "tests_test_router_test_add_signal_returns_201_with_id",
+      "target": "tests_test_router_make_fake_connect",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L153",
+      "weight": 1.0,
+      "source": "tests_test_router_test_get_candidate_404_when_missing",
+      "target": "tests_test_router_make_fake_connect",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L128",
+      "weight": 1.0,
+      "source": "tests_test_router_test_get_candidate_returns_candidate_and_signals",
+      "target": "tests_test_router_make_fake_connect",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L77",
+      "weight": 1.0,
+      "source": "tests_test_router_test_upsert_candidate_insert_returns_201",
+      "target": "tests_test_router_make_fake_connect",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L107",
+      "weight": 1.0,
+      "source": "tests_test_router_test_upsert_candidate_missing_id_returns_422",
+      "target": "tests_test_router_make_fake_connect",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L94",
+      "weight": 1.0,
+      "source": "tests_test_router_test_upsert_candidate_update_returns_200",
+      "target": "tests_test_router_make_fake_connect",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "tests_test_router_rationale_66",
+      "target": "tests_test_router_client",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L76",
+      "weight": 1.0,
+      "source": "tests_test_router_rationale_76",
+      "target": "tests_test_router_test_upsert_candidate_insert_returns_201",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L93",
+      "weight": 1.0,
+      "source": "tests_test_router_rationale_93",
+      "target": "tests_test_router_test_upsert_candidate_update_returns_200",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "tests_test_router_rationale_106",
+      "target": "tests_test_router_test_upsert_candidate_missing_id_returns_422",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L117",
+      "weight": 1.0,
+      "source": "tests_test_router_rationale_117",
+      "target": "tests_test_router_test_get_candidate_returns_candidate_and_signals",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L151",
+      "weight": 1.0,
+      "source": "tests_test_router_rationale_151",
+      "target": "tests_test_router_test_get_candidate_404_when_missing",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L170",
+      "weight": 1.0,
+      "source": "tests_test_router_rationale_170",
+      "target": "tests_test_router_test_add_signal_returns_201_with_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L191",
+      "weight": 1.0,
+      "source": "tests_test_router_rationale_191",
+      "target": "tests_test_router_test_add_signal_404_when_candidate_missing",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L207",
+      "weight": 1.0,
+      "source": "tests_test_router_rationale_207",
+      "target": "tests_test_router_test_add_signal_empty_raw_text_returns_422",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_router.py",
+      "source_location": "L218",
+      "weight": 1.0,
+      "source": "tests_test_router_rationale_218",
+      "target": "tests_test_router_test_health_endpoint",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "ee36e6bb79802cb9110094ea078a7034e1a4c2e5"
+}

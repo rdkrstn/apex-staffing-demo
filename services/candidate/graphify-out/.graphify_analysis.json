@@ -1,0 +1,225 @@
+{
+  "communities": {
+    "0": [
+      "basemodel",
+      "models",
+      "models_candidatedetailresponse",
+      "models_candidateresponse",
+      "models_candidateupsertrequest",
+      "models_rationale_1",
+      "models_signalout",
+      "models_signalrequest",
+      "models_signalresponse",
+      "response",
+      "router",
+      "router_add_signal",
+      "router_get_candidate",
+      "router_rationale_1",
+      "router_rationale_26",
+      "router_upsert_candidate"
+    ],
+    "1": [
+      "any",
+      "repository",
+      "repository_add_signal",
+      "repository_get_candidate",
+      "repository_list_signals",
+      "repository_rationale_1",
+      "repository_rationale_16",
+      "repository_rationale_56",
+      "repository_upsert_candidate"
+    ],
+    "2": [
+      "tests_test_router",
+      "tests_test_router_client",
+      "tests_test_router_rationale_1",
+      "tests_test_router_rationale_218",
+      "tests_test_router_rationale_66",
+      "tests_test_router_rationale_76",
+      "tests_test_router_test_health_endpoint",
+      "tests_test_router_test_upsert_candidate_insert_returns_201"
+    ],
+    "3": [
+      "tests_test_router_fakecursor",
+      "tests_test_router_fakecursor_execute",
+      "tests_test_router_fakecursor_fetchall",
+      "tests_test_router_fakecursor_fetchone",
+      "tests_test_router_fakecursor_init",
+      "tests_test_router_rationale_19"
+    ],
+    "4": [
+      "tests_test_router_make_fake_connect",
+      "tests_test_router_rationale_151",
+      "tests_test_router_rationale_191",
+      "tests_test_router_rationale_43",
+      "tests_test_router_test_add_signal_404_when_candidate_missing",
+      "tests_test_router_test_get_candidate_404_when_missing"
+    ],
+    "5": [
+      "fastapi",
+      "main",
+      "main_health",
+      "main_lifespan",
+      "main_rationale_1"
+    ],
+    "6": [
+      "tests_conftest",
+      "tests_conftest_rationale_1"
+    ],
+    "7": [
+      "tests_test_router_rationale_106",
+      "tests_test_router_test_upsert_candidate_missing_id_returns_422"
+    ],
+    "8": [
+      "tests_test_router_rationale_117",
+      "tests_test_router_test_get_candidate_returns_candidate_and_signals"
+    ],
+    "9": [
+      "tests_test_router_rationale_170",
+      "tests_test_router_test_add_signal_returns_201_with_id"
+    ],
+    "10": [
+      "tests_test_router_rationale_207",
+      "tests_test_router_test_add_signal_empty_raw_text_returns_422"
+    ],
+    "11": [
+      "tests_test_router_rationale_93",
+      "tests_test_router_test_upsert_candidate_update_returns_200"
+    ],
+    "12": [
+      "init"
+    ],
+    "13": [
+      "tests_init"
+    ]
+  },
+  "cohesion": {
+    "0": 0.20833333333333334,
+    "1": 0.2222222222222222,
+    "2": 0.25,
+    "3": 0.3333333333333333,
+    "4": 0.3333333333333333,
+    "5": 0.5,
+    "6": 1.0,
+    "7": 1.0,
+    "8": 1.0,
+    "9": 1.0,
+    "10": 1.0,
+    "11": 1.0,
+    "12": 1.0,
+    "13": 1.0
+  },
+  "gods": [
+    {
+      "id": "tests_test_router_make_fake_connect",
+      "label": "make_fake_connect()",
+      "degree": 10
+    },
+    {
+      "id": "tests_test_router_fakecursor",
+      "label": "FakeCursor",
+      "degree": 6
+    },
+    {
+      "id": "router_upsert_candidate",
+      "label": "upsert_candidate()",
+      "degree": 5
+    },
+    {
+      "id": "models_candidateupsertrequest",
+      "label": "CandidateUpsertRequest",
+      "degree": 3
+    },
+    {
+      "id": "models_candidateresponse",
+      "label": "CandidateResponse",
+      "degree": 3
+    },
+    {
+      "id": "models_signalrequest",
+      "label": "SignalRequest",
+      "degree": 3
+    },
+    {
+      "id": "models_signalresponse",
+      "label": "SignalResponse",
+      "degree": 3
+    },
+    {
+      "id": "models_signalout",
+      "label": "SignalOut",
+      "degree": 3
+    },
+    {
+      "id": "models_candidatedetailresponse",
+      "label": "CandidateDetailResponse",
+      "degree": 3
+    },
+    {
+      "id": "router_get_candidate",
+      "label": "get_candidate()",
+      "degree": 3
+    }
+  ],
+  "surprises": [
+    {
+      "source": "get_candidate()",
+      "target": "SignalOut",
+      "source_files": [
+        "router.py",
+        "models.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    },
+    {
+      "source": "upsert_candidate()",
+      "target": "CandidateUpsertRequest",
+      "source_files": [
+        "router.py",
+        "models.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "upsert_candidate()",
+      "target": "CandidateResponse",
+      "source_files": [
+        "router.py",
+        "models.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "add_signal()",
+      "target": "SignalRequest",
+      "source_files": [
+        "router.py",
+        "models.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "add_signal()",
+      "target": "SignalResponse",
+      "source_files": [
+        "router.py",
+        "models.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}
