@@ -1,0 +1,122 @@
+[
+  {
+    "candidate_id": "marcus-001",
+    "name": "Marcus Rivera",
+    "role_target": "Senior AE, SaaS",
+    "signals": [
+      "Closed the Q3 deal despite procurement pushback. Handles difficult CFOs like water off a duck.",
+      "Mentored 2 junior AEs, both promoted to mid-market in 12 months.",
+      "Lost the Acme deal but the client called back 6 months later specifically asking for him."
+    ]
+  },
+  {
+    "candidate_id": "lena-002",
+    "name": "Lena Okafor",
+    "role_target": "Finance Controller, interim",
+    "signals": [
+      "Stepped into a messy month-end close at a PE-backed manufacturer and shipped it clean in 9 days.",
+      "CFO said she was the only interim who actually understood the ERP, not just the spreadsheets on top of it.",
+      "Built the cash-flow forecast the board still uses; nobody's touched it since."
+    ]
+  },
+  {
+    "candidate_id": "dev-003",
+    "name": "Dev Patel",
+    "role_target": "Backend Engineer, Python",
+    "signals": [
+      "Refactored the billing service from a 2000-line monolith into 4 modules without a single regression.",
+      "Candidates always undersell him; his slack answers in the support channel are clearer than the docs.",
+      "He turned down a staff role to keep shipping; wants hard problems, not titles."
+    ]
+  },
+  {
+    "candidate_id": "sofia-004",
+    "name": "Sofia Marchetti",
+    "role_target": "Senior AE, SaaS",
+    "signals": [
+      "Sells into legal/compliance buyers without scaring them; rare for an AE.",
+      "Pulled a stalled Q4 deal across the line by reframing it as a risk reduction, not a feature win.",
+      "Her deals close slower but never churn — 0% logo loss at 12 months."
+    ]
+  },
+  {
+    "candidate_id": "tom-005",
+    "name": "Tom Whitaker",
+    "role_target": "Ops Manager, DTC",
+    "signals": [
+      "Ran fulfillment through the holiday spike without hiring; just reorganized the 3PL relationship.",
+      "Owner trusts him enough to leave town during peak, which he does.",
+      "His post-mortems are the only ones people actually read."
+    ]
+  },
+  {
+    "candidate_id": "amara-006",
+    "name": "Amara Bello",
+    "role_target": "Finance Controller, interim",
+    "signals": [
+      "Came in after a fraud discovery, rebuilt the controls, and stayed 3 extra months to handhold the new hire.",
+      "Audit partner said her workpapers were the cleanest they'd seen that year.",
+      "Quietly ruthless with vendors; cut 14% off the indirect spend without anyone noticing until quarter-end."
+    ]
+  },
+  {
+    "candidate_id": "raj-007",
+    "name": "Raj Sundaram",
+    "role_target": "Backend Engineer, Python",
+    "signals": [
+      "Owns the queue infra nobody else wants to touch; the team sleeps because he does.",
+      "Wrote the migration that finally killed the legacy DB. Took 3 weekends. No drama.",
+      "Pair-programs with juniors on Fridays; two of them are now mid-level."
+    ]
+  },
+  {
+    "candidate_id": "nina-008",
+    "name": "Nina Vasquez",
+    "role_target": "Senior AE, Enterprise",
+    "signals": [
+      "Works the buying committee, not the champion. Five stakeholders, five calls, one close.",
+      "Procurement tried to stall her 3 times; she had the redlines pre-written each time.",
+      "She's the one you send when the deal is technically won but politically stuck."
+    ]
+  },
+  {
+    "candidate_id": "greg-009",
+    "name": "Greg Holm",
+    "role_target": "Ops Manager, 3PL",
+    "signals": [
+      "Can read a pick path diagram the way a pilot reads a checklist.",
+      "Cut dock-to-stock from 36 to 11 hours by re sequencing inbound; no capex.",
+      "Foreman-level trust with the floor; they'll follow him into a new building."
+    ]
+  },
+  {
+    "candidate_id": "priya-010",
+    "name": "Priya Nair",
+    "role_target": "Data Engineer",
+    "signals": [
+      "Built the dbt layer the analytics team now treats as source-of-truth.",
+      "Refuses to ship a model without tests; the analysts stopped filing 'is this right' tickets.",
+      "Quiet in standup, loud in the PR review."
+    ]
+  },
+  {
+    "candidate_id": "kai-011",
+    "name": "Kai Tanaka",
+    "role_target": "Senior AE, SaaS",
+    "signals": [
+      "Turned a 6-month stalled pilot into a paid deal by getting the customer's CFO a win to report.",
+      "Coaches the SDR team on cold-call openers in his spare cycles.",
+      "Clients re-request him by name even after he rolls off."
+    ]
+  },
+  {
+    "candidate_id": "fatima-012",
+    "name": "Fatima Haddad",
+    "role_target": "Finance Controller, interim",
+    "signals": [
+      "First interim the PE sponsor didn't try to replace with a Big-4 secondment.",
+      "Her variance commentary is the deck the CEO reads on the plane.",
+      "She'll tell a founder their numbers are wrong, in writing, and be right."
+    ]
+  }
+]

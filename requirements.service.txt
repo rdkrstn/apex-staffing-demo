@@ -1,0 +1,15 @@
+# Canonical superset of deps for all FastAPI services. Shared Dockerfile.service installs this.
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+redis==5.2.1
+qdrant-client==1.12.2
+httpx==0.28.1
+openai==1.58.1
+cohere==5.13.0
+psycopg[binary]==3.2.3
+# dev/test (also used in container for any ad-hoc pytest)
+pytest==8.3.4
+pytest-asyncio==0.25.0
+pytest-httpx==0.35.0

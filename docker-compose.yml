@@ -1,0 +1,107 @@
+name: apex-staffing
+
+services:
+  ingest:
+    build:
+      context: .
+      dockerfile: Dockerfile.service
+    image: apex-ingest
+    container_name: apex-ingest
+    ports: ["8002:8002"]
+    env_file: .env
+    environment:
+      SERVICE_NAME: ingest
+      SERVICE_PORT: "8002"
+    depends_on:
+      redis: { condition: service_healthy }
+    command: uvicorn services.ingest.main:app --host 0.0.0.0 --port 8002
+
+  embedding:
+    build:
+      context: .
+      dockerfile: Dockerfile.service
+    image: apex-embedding
+    container_name: apex-embedding
+    ports: ["8003:8003"]
+    env_file: .env
+    environment:
+      SERVICE_NAME: embedding
+      SERVICE_PORT: "8003"
+    depends_on:
+      redis: { condition: service_healthy }
+      qdrant: { condition: service_healthy }
+    command: uvicorn services.embedding.main:app --host 0.0.0.0 --port 8003
+
+  candidate:
+    build:
+      context: .
+      dockerfile: Dockerfile.service
+    image: apex-candidate
+    container_name: apex-candidate
+    ports: ["8001:8001"]
+    env_file: .env
+    environment:
+      SERVICE_NAME: candidate
+      SERVICE_PORT: "8001"
+    depends_on:
+      postgres: { condition: service_healthy }
+    command: uvicorn services.candidate.main:app --host 0.0.0.0 --port 8001
+
+  match:
+    build:
+      context: .
+      dockerfile: Dockerfile.service
+    image: apex-match
+    container_name: apex-match
+    ports: ["8000:8000"]
+    env_file: .env
+    environment:
+      SERVICE_NAME: match
+      SERVICE_PORT: "8000"
+    depends_on:
+      qdrant: { condition: service_healthy }
+      candidate: { condition: service_started }
+    command: uvicorn services.match.main:app --host 0.0.0.0 --port 8000
+
+  qdrant:
+    image: qdrant/qdrant:v1.12.4
+    container_name: apex-qdrant
+    ports: ["6333:6333", "6334:6334"]
+    volumes: ["qdrant_data:/qdrant/storage"]
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:6333/healthz"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+  postgres:
+    image: postgres:16-alpine
+    container_name: apex-postgres
+    ports: ["5432:5432"]
+    environment:
+      POSTGRES_USER: apex
+      POSTGRES_PASSWORD: apex
+      POSTGRES_DB: apex
+    volumes: ["pg_data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U apex -d apex"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+  redis:
+    image: redis:7-alpine
+    container_name: apex-redis
+    ports: ["6379:6379"]
+    command: redis-server --appendonly yes
+    volumes: ["redis_data:/data"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+volumes:
+  qdrant_data:
+  pg_data:
+  redis_data:

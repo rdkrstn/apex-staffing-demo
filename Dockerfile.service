@@ -1,0 +1,23 @@
+# Shared base for all FastAPI services. One image, one process per service (see docker-compose.yml).
+FROM python:3.11-slim
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PIP_NO_CACHE_DIR=1 \
+    PIP_DISABLE_PIP_VERSION_CHECK=1
+
+WORKDIR /app
+
+# Per-service requirements are merged at build time. Services share this base image;
+# each service's requirements.txt is installed. We install the union by copying all of them,
+# but to keep one image simple, install the canonical superset listed in requirements.service.txt.
+COPY requirements.service.txt .
+RUN pip install --no-cache-dir -r requirements.service.txt
+
+# Copy the monorepo so intra-package imports (services.* , packages.db) resolve.
+COPY packages ./packages
+COPY services ./services
+
+# Each container sets SERVICE_NAME + SERVICE_PORT and runs its own uvicorn command.
+ENV PYTHONPATH=/app
+EXPOSE 8000 8001 8002 8003
