@@ -1,0 +1,148 @@
+{
+  "communities": {
+    "0": [
+      "tests_test_webhook",
+      "tests_test_webhook_client",
+      "tests_test_webhook_rationale_1",
+      "tests_test_webhook_rationale_100",
+      "tests_test_webhook_rationale_49",
+      "tests_test_webhook_rationale_77",
+      "tests_test_webhook_test_health_endpoint",
+      "tests_test_webhook_test_webhook_empty_signal_returns_422",
+      "tests_test_webhook_test_webhook_happy_path_without_source"
+    ],
+    "1": [
+      "basemodel",
+      "models",
+      "models_rationale_1",
+      "models_webhookrequest",
+      "models_webhookresponse",
+      "router",
+      "router_rationale_1",
+      "router_webhook"
+    ],
+    "2": [
+      "main",
+      "main_health",
+      "main_rationale_1"
+    ],
+    "3": [
+      "config",
+      "config_rationale_1"
+    ],
+    "4": [
+      "tests_conftest",
+      "tests_conftest_rationale_1"
+    ],
+    "5": [
+      "tests_test_webhook_rationale_20",
+      "tests_test_webhook_test_webhook_happy_path_publishes_to_redis_stream"
+    ],
+    "6": [
+      "tests_test_webhook_rationale_65",
+      "tests_test_webhook_test_webhook_missing_candidate_id_returns_422"
+    ],
+    "7": [
+      "tests_test_webhook_rationale_89",
+      "tests_test_webhook_test_webhook_missing_signal_returns_422"
+    ],
+    "8": [
+      "init"
+    ],
+    "9": [
+      "tests_init"
+    ]
+  },
+  "cohesion": {
+    "0": 0.2222222222222222,
+    "1": 0.32142857142857145,
+    "2": 0.6666666666666666,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0,
+    "6": 1.0,
+    "7": 1.0,
+    "8": 1.0,
+    "9": 1.0
+  },
+  "gods": [
+    {
+      "id": "models_webhookrequest",
+      "label": "WebhookRequest",
+      "degree": 3
+    },
+    {
+      "id": "models_webhookresponse",
+      "label": "WebhookResponse",
+      "degree": 3
+    },
+    {
+      "id": "router_webhook",
+      "label": "webhook()",
+      "degree": 3
+    },
+    {
+      "id": "tests_test_webhook_test_webhook_happy_path_publishes_to_redis_stream",
+      "label": "test_webhook_happy_path_publishes_to_redis_stream()",
+      "degree": 2
+    },
+    {
+      "id": "tests_test_webhook_test_webhook_happy_path_without_source",
+      "label": "test_webhook_happy_path_without_source()",
+      "degree": 2
+    },
+    {
+      "id": "tests_test_webhook_test_webhook_missing_candidate_id_returns_422",
+      "label": "test_webhook_missing_candidate_id_returns_422()",
+      "degree": 2
+    },
+    {
+      "id": "tests_test_webhook_test_webhook_empty_signal_returns_422",
+      "label": "test_webhook_empty_signal_returns_422()",
+      "degree": 2
+    },
+    {
+      "id": "tests_test_webhook_test_webhook_missing_signal_returns_422",
+      "label": "test_webhook_missing_signal_returns_422()",
+      "degree": 2
+    },
+    {
+      "id": "tests_test_webhook_test_health_endpoint",
+      "label": "test_health_endpoint()",
+      "degree": 2
+    },
+    {
+      "id": "config_rationale_1",
+      "label": "Service-local config surface. Thin re-export of shared settings (no extras neede",
+      "degree": 1
+    }
+  ],
+  "surprises": [
+    {
+      "source": "webhook()",
+      "target": "WebhookRequest",
+      "source_files": [
+        "router.py",
+        "models.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "webhook()",
+      "target": "WebhookResponse",
+      "source_files": [
+        "router.py",
+        "models.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}
