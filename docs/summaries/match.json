@@ -1,0 +1,32 @@
+{
+  "service": "match",
+  "type": "Backend Architect (FastAPI + vector search + rerank)",
+  "port": 8000,
+  "container": "apex-match",
+  "responsibility": "The search pipeline: embed query (OpenAI) -> Qdrant top-K (~20) -> group by candidate_id (max score + best evidence) -> Cohere Rerank (OpenRouter cohere/rerank-v3.5 fallback) -> join candidate name via candidate GET -> return evidence_quote = highest-scoring signal.",
+  "endpoints": [
+    {"method": "POST", "path": "/search", "request": {"query": "string (min 1)", "limit": "int (default 3)"}, "response": "[{candidate_id, name, score, evidence_quote}]"},
+    {"method": "GET", "path": "/health", "response": {"status": "ok", "service": "match"}}
+  ],
+  "dependencies": ["qdrant", "candidate", "openai", "cohere", "openrouter"],
+  "consumes": [],
+  "publishes": [],
+  "writes_to": [],
+  "build_status": "tested-live",
+  "tests": {"pass": 6, "fail": 0, "scope": "happy path (rerank picks winner, evidence = top signal); empty query early-return; no-hits empty; candidate-service error degrades name to '' (not dropped); endpoint shape via TestClient; model validation"},
+  "live_verification": "POST /search {\"query\":\"top closer who handles difficult CFOs\",\"limit\":3} -> Marcus Rivera 0.529 (evidence: '...Handles difficult CFOs like water off a duck.'), Kai Tanaka 0.069, Lena Okafor 0.065. Second query (python backend) returned Dev Patel / Marcus Rivera / Raj Sundaram. Full chain OpenAI embed -> Qdrant -> OpenRouter rerank-v3.5 -> name join confirmed.",
+  "graphify": {"enabled": true, "scope": "services/match", "graph_dir": "services/match/graphify-out"},
+  "findings": {
+    "what_broke": [
+      "Rerank 500: COHERE_API_KEY was empty and the first OpenRouter key in .env returned 401 'User not found' (dead key). OpenRouter /rerank + cohere/rerank-v3.5 is real and our request/response shape is correct — it was purely an invalid credential. Fix: user pasted a valid OpenRouter key; recreated match container to pick up .env.",
+      "AIML API has no /v1/rerank endpoint (404) — it cannot serve as a rerank fallback, only as an embeddings fallback."
+    ],
+    "what_worked": [
+      "Pure injectable ranker (run_search takes qdrant, embed_fn, rerank_fn, http_client) made the 6 unit tests trivial to mock and kept the router thin.",
+      "Cohere-primary -> OpenRouter cohere/rerank-v3.5 fallback keeps a true rerank model when COHERE_API_KEY is empty (NOT a cosine approximation).",
+      "Candidate-service failure degrades name to '' without dropping the result — search stays useful during partial outages.",
+      "evidence_quote = highest-Qdrant-score signal of the winning candidate, so the quote matches the candidate returned."
+    ]
+  },
+  "tokens": {"graphify_enabled": true}
+}

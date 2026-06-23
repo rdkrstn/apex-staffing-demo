@@ -1,0 +1,28 @@
+{
+  "service": "web",
+  "type": "Frontend Developer (Next.js 14 App Router)",
+  "port": 3000,
+  "container": "apex-web",
+  "responsibility": "Single search page: search box -> POST :8000/search -> top-3 candidate cards with evidence quotes. Standalone Next.js build served from the container.",
+  "endpoints": [
+    {"method": "GET", "path": "/", "returns": "HTML search page (title: 'Apex Staffing — Candidate Match')"}
+  ],
+  "dependencies": ["match"],
+  "build_status": "built-live",
+  "tests": {"pass": 0, "fail": 0, "scope": "no automated tests (Playwright was stretch, not gate). Live check: GET :3000/ -> HTTP 200, correct title."},
+  "live_verification": "Container 'Ready in 184ms'; GET / returns 200 with <title>Apex Staffing — Candidate Match</title>.",
+  "graphify": {"enabled": true, "scope": "apps/web"},
+  "findings": {
+    "what_broke": [],
+    "what_worked": [
+      "NEXT_PUBLIC_MATCH_URL defaults to http://localhost:8000 and is build-time inlined — correct for local dev because the browser hits the host-mapped :8000 -> match container.",
+      "Hand-written shadcn-style components (button/input/card) + cn() utility avoid a full shadcn CLI init for a one-page app.",
+      "Next standalone build keeps the image small and matches the Dockerfile output dir."
+    ],
+    "notes": [
+      "npm audit flagged next 14.2.15; bump to 14.2.33+ when convenient (non-blocking).",
+      "Playwright stretch not run — curl + pytest were the gate."
+    ]
+  },
+  "tokens": {"graphify_enabled": true}
+}

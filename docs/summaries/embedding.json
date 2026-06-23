@@ -1,0 +1,29 @@
+{
+  "service": "embedding",
+  "type": "AI Engineer (FastAPI + async worker)",
+  "port": 8003,
+  "container": "apex-embedding",
+  "responsibility": "Consume the Redis Stream `signals`, embed each signal with OpenAI text-embedding-3-small (AIML fallback), and upsert 1536-dim vectors into Qdrant `candidate_signals`. Idempotent via uuid5 point ids.",
+  "endpoints": [
+    {"method": "GET", "path": "/health", "response": {"status": "ok", "service": "embedding"}}
+  ],
+  "dependencies": ["redis", "qdrant", "openai", "aiml"],
+  "consumes": [{"stream": "signals", "group": "embedding-workers", "block_ms": 2000}],
+  "publishes": [],
+  "writes_to": [{"store": "qdrant", "collection": "candidate_signals", "vector_dim": 1536, "distance": "Cosine", "payload": ["candidate_id", "source", "raw_text", "embedded_at"]}],
+  "build_status": "tested-live",
+  "tests": {"pass": 9, "fail": 0, "scope": "process_message/process_batch/worker_loop via asyncio.to_thread; uuid5 idempotency; dim guard; BUSYGROUP handling; OpenAI+AIML fallback mocked"},
+  "live_verification": "seeded 36 signals -> 36 vectors present in Qdrant (count=36). Live OpenAI embed confirmed (duration_ms ~1.1-3.5s per signal in JSON logs).",
+  "graphify": {"enabled": true, "scope": "services/embedding", "graph_dir": "services/embedding/graphify-out"},
+  "findings": {
+    "what_broke": [
+      "Qdrant image ships no curl/wget, so a curl-based healthcheck failed and blocked this service from starting. Fix: removed qdrant healthcheck in docker-compose; depend_on service_started + restart: unless-stopped."
+    ],
+    "what_worked": [
+      "uuid5(candidate_id+signal) gives idempotent point ids — re-delivery from the stream upserts instead of duplicating.",
+      "asyncio.to_thread keeps blocking redis XREADGROUP off the event loop while worker_loop stays async.",
+      "BUSYGROUP (group already exists) is handled, so container restarts don't crash the worker."
+    ]
+  },
+  "tokens": {"graphify_enabled": true}
+}

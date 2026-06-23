@@ -1,0 +1,28 @@
+{
+  "service": "candidate",
+  "type": "Backend Architect (FastAPI + Postgres)",
+  "port": 8001,
+  "container": "apex-candidate",
+  "responsibility": "Source of truth for candidate identity + raw signals in Postgres. Dedup upserts candidates; FK-safe signal inserts in a single transaction. Serves the name join for match.",
+  "endpoints": [
+    {"method": "POST", "path": "/candidates", "request": {"candidate_id": "string", "name": "string", "role_target": "string"}, "response": "CandidateResponse"},
+    {"method": "GET", "path": "/candidates/{candidate_id}", "response": "CandidateDetailResponse (candidate + signals[])"},
+    {"method": "POST", "path": "/candidates/{candidate_id}/signals", "request": {"source": "string", "raw_text": "string"}, "response": "SignalResponse"},
+    {"method": "GET", "path": "/health", "response": {"status": "ok", "service": "candidate"}}
+  ],
+  "dependencies": ["postgres"],
+  "consumes": [],
+  "publishes": [],
+  "writes_to": [{"store": "postgres", "tables": ["candidates(candidate_id PK, name, role_target, created_at)", "signals(id PK, candidate_id FK, source, raw_text, created_at)"]}],
+  "build_status": "tested",
+  "tests": {"pass": 9, "fail": 0, "scope": "upsert (insert vs update via xmax=0 idiom); FK-safe signal insert in one txn; 3 endpoints happy + error; /health"},
+  "graphify": {"enabled": true, "scope": "services/candidate", "graph_dir": "services/candidate/graphify-out"},
+  "findings": {
+    "what_broke": [],
+    "what_worked": [
+      "ON CONFLICT upsert with xmax=0 distinguishes insert from update cleanly.",
+      "Candidate + signal insert in a single transaction preserves the FK even if the candidate was just upserted in the same txn."
+    ]
+  },
+  "tokens": {"graphify_enabled": true}
+}

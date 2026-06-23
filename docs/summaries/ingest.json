@@ -1,0 +1,25 @@
+{
+  "service": "ingest",
+  "type": "Backend Architect (FastAPI)",
+  "port": 8002,
+  "container": "apex-ingest",
+  "responsibility": "Accept signal webhooks and enqueue them onto the Redis Stream `signals` for async embedding. Stateless entry point into the pipeline.",
+  "endpoints": [
+    {"method": "POST", "path": "/webhook", "status": 202, "request": {"candidate_id": "string", "signal": "string (min 1)", "source": "string (default 'resume')"}, "response": {"status": "queued", "stream_offset": "<id>-<seq>"}},
+    {"method": "GET", "path": "/health", "response": {"status": "ok", "service": "ingest"}}
+  ],
+  "dependencies": ["redis"],
+  "consumes": [],
+  "publishes": [{"stream": "signals", "message": {"candidate_id": "string", "signal": "string", "source": "string"}}],
+  "build_status": "tested",
+  "tests": {"pass": 6, "fail": 0, "scope": "happy path 202 + stream offset; 422 on empty fields; /health"},
+  "graphify": {"enabled": true, "scope": "services/ingest", "graph_dir": "services/ingest/graphify-out"},
+  "findings": {
+    "what_broke": [],
+    "what_worked": [
+      "Pydantic Field(min_length=1) gives clean 422s without manual validation.",
+      "XADD returns the stream id used as the response stream_offset — no second lookup."
+    ]
+  },
+  "tokens": {"graphify_enabled": true}
+}
