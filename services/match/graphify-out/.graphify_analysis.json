@@ -1,0 +1,201 @@
+{
+  "communities": {
+    "0": [
+      "any",
+      "client",
+      "protocol",
+      "ranker",
+      "ranker_fetch_name",
+      "ranker_qdrantlike",
+      "ranker_qdrantlike_search",
+      "ranker_rationale_1",
+      "ranker_rationale_29",
+      "ranker_rationale_51",
+      "ranker_run_search",
+      "settings"
+    ],
+    "1": [
+      "basemodel",
+      "models",
+      "models_matchresult",
+      "models_rationale_1",
+      "models_searchrequest",
+      "router",
+      "router_rationale_1",
+      "router_search",
+      "tests_test_search_test_models_validate"
+    ],
+    "2": [
+      "tests_test_search_fakehttp",
+      "tests_test_search_fakehttp_close",
+      "tests_test_search_fakehttp_get",
+      "tests_test_search_fakehttp_init",
+      "tests_test_search_rationale_46",
+      "tests_test_search_test_search_no_hits_returns_empty"
+    ],
+    "3": [
+      "simplenamespace",
+      "tests_test_search_point",
+      "tests_test_search_test_search_candidate_service_error_degrades_name",
+      "tests_test_search_test_search_happy_path"
+    ],
+    "4": [
+      "tests_test_search_fakeresp",
+      "tests_test_search_fakeresp_init",
+      "tests_test_search_fakeresp_json",
+      "tests_test_search_fakeresp_raise_for_status"
+    ],
+    "5": [
+      "main",
+      "main_health",
+      "main_rationale_1"
+    ],
+    "6": [
+      "tests_test_search",
+      "tests_test_search_fake_embed",
+      "tests_test_search_rationale_1"
+    ],
+    "7": [
+      "tests_test_search_app",
+      "tests_test_search_rationale_190",
+      "tests_test_search_test_search_endpoint_via_test_client"
+    ],
+    "8": [
+      "tests_test_search_make_rerank",
+      "tests_test_search_rationale_68",
+      "tests_test_search_test_search_empty_query_returns_empty"
+    ],
+    "9": [
+      "init"
+    ],
+    "10": [
+      "tests_init"
+    ]
+  },
+  "cohesion": {
+    "0": 0.24242424242424243,
+    "1": 0.3055555555555556,
+    "2": 0.4,
+    "3": 0.8333333333333334,
+    "4": 0.5,
+    "5": 0.6666666666666666,
+    "6": 0.6666666666666666,
+    "7": 0.6666666666666666,
+    "8": 0.6666666666666666,
+    "9": 1.0,
+    "10": 1.0
+  },
+  "gods": [
+    {
+      "id": "ranker_run_search",
+      "label": "run_search()",
+      "degree": 12
+    },
+    {
+      "id": "tests_test_search_fakehttp",
+      "label": "_FakeHttp",
+      "degree": 11
+    },
+    {
+      "id": "tests_test_search_test_search_endpoint_via_test_client",
+      "label": "test_search_endpoint_via_test_client()",
+      "degree": 8
+    },
+    {
+      "id": "tests_test_search_fakeresp",
+      "label": "_FakeResp",
+      "degree": 7
+    },
+    {
+      "id": "tests_test_search_make_rerank",
+      "label": "_make_rerank()",
+      "degree": 7
+    },
+    {
+      "id": "models_searchrequest",
+      "label": "SearchRequest",
+      "degree": 6
+    },
+    {
+      "id": "models_matchresult",
+      "label": "MatchResult",
+      "degree": 6
+    },
+    {
+      "id": "tests_test_search_test_search_happy_path",
+      "label": "test_search_happy_path()",
+      "degree": 6
+    },
+    {
+      "id": "tests_test_search_test_search_no_hits_returns_empty",
+      "label": "test_search_no_hits_returns_empty()",
+      "degree": 6
+    },
+    {
+      "id": "tests_test_search_test_search_candidate_service_error_degrades_name",
+      "label": "test_search_candidate_service_error_degrades_name()",
+      "degree": 6
+    }
+  ],
+  "surprises": [
+    {
+      "source": "_FakeHttp",
+      "target": "SearchRequest",
+      "source_files": [
+        "tests/test_search.py",
+        "models.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "_FakeResp",
+      "target": "SearchRequest",
+      "source_files": [
+        "tests/test_search.py",
+        "models.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "_FakeHttp",
+      "target": "MatchResult",
+      "source_files": [
+        "tests/test_search.py",
+        "models.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "_FakeResp",
+      "target": "MatchResult",
+      "source_files": [
+        "tests/test_search.py",
+        "models.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "search()",
+      "target": "run_search()",
+      "source_files": [
+        "router.py",
+        "ranker.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}
