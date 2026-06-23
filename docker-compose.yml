@@ -101,6 +101,19 @@ services:
       timeout: 3s
       retries: 12
 
+  web:
+    build:
+      context: ./apps/web
+      dockerfile: Dockerfile
+    container_name: apex-web
+    ports: ["3000:3000"]
+    environment:
+      SERVICE_NAME: web
+    depends_on:
+      match: { condition: service_started }
+    # NEXT_PUBLIC_MATCH_URL is build-time inlined (default http://localhost:8000 in app code),
+    # correct for local dev: the browser hits the host-mapped :8000 -> match container.
+
 volumes:
   qdrant_data:
   pg_data:
