@@ -29,7 +29,8 @@ services:
       SERVICE_PORT: "8003"
     depends_on:
       redis: { condition: service_healthy }
-      qdrant: { condition: service_healthy }
+      qdrant: { condition: service_started }
+    restart: unless-stopped
     command: uvicorn services.embedding.main:app --host 0.0.0.0 --port 8003
 
   candidate:
@@ -59,8 +60,9 @@ services:
       SERVICE_NAME: match
       SERVICE_PORT: "8000"
     depends_on:
-      qdrant: { condition: service_healthy }
+      qdrant: { condition: service_started }
       candidate: { condition: service_started }
+    restart: unless-stopped
     command: uvicorn services.match.main:app --host 0.0.0.0 --port 8000
 
   qdrant:
@@ -68,11 +70,8 @@ services:
     container_name: apex-qdrant
     ports: ["6333:6333", "6334:6334"]
     volumes: ["qdrant_data:/qdrant/storage"]
-    healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:6333/healthz"]
-      interval: 5s
-      timeout: 3s
-      retries: 12
+    # No healthcheck: the qdrant image ships no curl/wget. embedding/match depend on service_started
+    # and have restart: unless-stopped to survive the brief startup race.
 
   postgres:
     image: postgres:16-alpine
