@@ -18,8 +18,12 @@ interface MatchResult {
 
 type Status = "idle" | "loading" | "error" | "done";
 
-/** Public env var. Falls back to localhost so the browser can reach the service. */
-const MATCH_URL = process.env.NEXT_PUBLIC_MATCH_URL ?? "http://localhost:8000";
+/**
+ * Same-origin proxy route -> match /search. The browser posts here (no CORS);
+ * the Next server forwards to the match service server-side. See
+ * app/api/search/route.ts.
+ */
+const SEARCH_ENDPOINT = "/api/search";
 
 /** Format a 0–1 score as a two-decimal number (e.g. 0.87). */
 function formatScore(score: number): string {
@@ -42,7 +46,7 @@ export default function Page() {
     setError("");
 
     try {
-      const res = await fetch(`${MATCH_URL}/search`, {
+      const res = await fetch(SEARCH_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ query: q, limit: 3 }),
@@ -130,7 +134,7 @@ export default function Page() {
                 </p>
                 <p className="mt-1 text-sm text-ink-soft">{error}</p>
                 <p className="mt-2 text-xs text-muted">
-                  Is the match service running at <code className="font-mono text-ink-soft">{MATCH_URL}</code>?
+                  Check that the search service is reachable from the web app.
                 </p>
               </div>
             </div>

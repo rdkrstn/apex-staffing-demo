@@ -108,6 +108,10 @@ services:
     ports: ["3000:3000"]
     environment:
       SERVICE_NAME: web
+      # Server-side upstream for the /api/search proxy route. Same <SERVICE>_URL
+      # convention as CANDIDATE_URL=http://candidate:8001. Read at runtime by
+      # apps/web/app/api/search/route.ts (NOT NEXT_PUBLIC_* -> no rebuild to change).
+      MATCH_URL: http://match:8000
     depends_on:
       match: { condition: service_started }
     # NEXT_PUBLIC_MATCH_URL is build-time inlined (default http://localhost:8000 in app code),
