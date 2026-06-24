@@ -1,0 +1,227 @@
+[
+  {
+    "candidate_id": "marcus-001",
+    "resume": [
+      "Senior Account Executive, SaaS — 9 yrs. Quota-carrying across mid-market and enterprise; 118% avg attainment over 4 cycles.",
+      "Closed $4.2M net-new ARR at Acme/Q3 by reframing procurement objections with a CFO-led ROI model.",
+      "Stands up MEDDPICC qualification; mentors 2 junior AEs (both promoted to mid-market within 12 months).",
+      "BA Economics, UT Austin."
+    ]
+  },
+  {
+    "candidate_id": "lena-002",
+    "resume": [
+      "Fractional/Interim Finance Controller — 12 yrs in PE-backed manufacturing and DTC.",
+      "Led a 9-day month-end close rescue at a PE-backed manufacturer; rebuilt the close calendar and reconciliations.",
+      "Authored the multi-entity cash-flow forecast still in use by the board; NetSuite + Adaptive planning.",
+      "CPA (inactive); BSc Accounting."
+    ]
+  },
+  {
+    "candidate_id": "dev-003",
+    "resume": [
+      "Senior Backend Engineer, Python — 10 yrs. FastAPI, Postgres, Celery, AWS.",
+      "Decomposed a 2000-line billing monolith into 4 bounded modules with zero production regressions.",
+      "Owns the pricing-service domain; introduced contract tests that cut integration flake to near-zero.",
+      "BSc Computer Science."
+    ]
+  },
+  {
+    "candidate_id": "sofia-004",
+    "resume": [
+      "Senior Account Executive, SaaS — 7 yrs selling into legal and compliance buyers.",
+      "0% logo churn at 12 months; reframed a stalled Q4 deal as risk-reduction to close legal.",
+      "Operates a documented multi-threaded procurement motion with pre-written redlines.",
+      "JD (non-practicing)."
+    ]
+  },
+  {
+    "candidate_id": "tom-005",
+    "resume": [
+      "Operations Manager, DTC — 8 yrs fulfillment and 3PL operations.",
+      "Ran peak-season fulfillment through a 3x spike with no net hires; renegotiated 3PL SLA terms.",
+      "Introduced weekly post-mortems adopted org-wide as the readable standard.",
+      "BA Supply Chain Management."
+    ]
+  },
+  {
+    "candidate_id": "amara-006",
+    "resume": [
+      "Interim Finance Controller — fraud-recovery and controls specialist, 11 yrs.",
+      "Rebuilt internal controls post-fraud at a series-B; cut indirect spend 14% quietly.",
+      "Audit partners cited workpapers as the cleanest of the year; SOX walkthroughs owner.",
+      "CPA; M.Acc."
+    ]
+  },
+  {
+    "candidate_id": "raj-007",
+    "resume": [
+      "Staff/Principal Backend Engineer, Python — 11 yrs. Redis Streams, Kafka, Postgres, k8s.",
+      "Owned and stabilized the queue infrastructure; authored the legacy-DB cutover migration.",
+      "Ran Friday pair-programming sessions; graduated two juniors to mid-level.",
+      "BEng Computer Engineering."
+    ]
+  },
+  {
+    "candidate_id": "nina-008",
+    "resume": [
+      "Enterprise Account Executive — 10 yrs complex committee-driven deals.",
+      "Closes politically-stuck deals: five-stakeholder, five-call motions to single-close.",
+      "Pre-writes procurement redlines; maintains 3x stakeholder maps in Salesforce.",
+      "MBA, Finance."
+    ]
+  },
+  {
+    "candidate_id": "greg-009",
+    "resume": [
+      "Operations Manager, 3PL/Warehouse — 15 yrs floor and inbound operations.",
+      "Cut dock-to-stock from 36 to 11 hours by resequencing inbound; no capex.",
+      "Holds foreman-level trust on the floor; led two building startups.",
+      "Lean Six Sigma Black Belt."
+    ]
+  },
+  {
+    "candidate_id": "priya-010",
+    "resume": [
+      "Data Engineer — 7 yrs. dbt, Snowflake, Airflow, Python.",
+      "Built the dbt layer the analytics team treats as source-of-truth; introduced model tests.",
+      "Eliminated analyst 'is this right' tickets via tested, documented models.",
+      "MS Data Science."
+    ]
+  },
+  {
+    "candidate_id": "kai-011",
+    "resume": [
+      "Senior Account Executive, SaaS — 6 yrs product-led to sales-led conversions.",
+      "Converted a 6-month stalled pilot to paid by securing a CFO-reported win.",
+      "Coaches the SDR team on cold-call openers; clients re-request by name.",
+      "BA Communications."
+    ]
+  },
+  {
+    "candidate_id": "fatima-012",
+    "resume": [
+      "Interim Finance Controller, PE-backed — 13 yrs fractional leadership.",
+      "First interim retained by a PE sponsor over a Big-4 secondment; produces CEO board commentary.",
+      "Will challenge founder numbers in writing and be correct; multi-entity consolidation lead.",
+      "CPA; MBA."
+    ]
+  },
+  {
+    "candidate_id": "imran-013",
+    "resume": [
+      "Research Scientist, Computational Biology — PhD, 6 yrs protein engineering pipelines.",
+      "Built a folding pipeline that cleared a 6-month lab backlog in 3 weeks; open-sourced with reproducibility README.",
+      "Bridges ML and clinical stakeholders; explains models without losing the math.",
+      "PhD Computational Biology; BSc Biochemistry."
+    ]
+  },
+  {
+    "candidate_id": "meilin-014",
+    "resume": [
+      "Executive Assistant / Chief of Staff — 9 yrs supporting Series B–D founders.",
+      "Reorganized a chaotic founder calendar into an operating cadence within one month.",
+      "Authors exec one-line summaries adopted as the team's preferred digest.",
+      "PMP; BA Organizational Psychology."
+    ]
+  },
+  {
+    "candidate_id": "diego-015",
+    "resume": [
+      "Site Reliability Engineer — 10 yrs. k8s, Terraform, Datadog, Prometheus.",
+      "Reduced pager noise 80% by resolving root causes rather than muting alerts.",
+      "Authored the runbooks the on-call actually opens; shipped blue/green to a frozen release path.",
+      "AWS Professional; BSc CS."
+    ]
+  },
+  {
+    "candidate_id": "hannah-016",
+    "resume": [
+      "Product Manager, B2B SaaS — 8 yrs PLG and sales-assisted motions.",
+      "Killed a roadmap pet project in week one; shortened PRDs to engineering-readable length.",
+      "Runs churned-customer win-back loops; recovered two logos via listening outreach.",
+      "MBA; BS Computer Science."
+    ]
+  },
+  {
+    "candidate_id": "felicity-017",
+    "resume": [
+      "Data Scientist — PhD Statistics, 7 yrs experimentation and causal inference.",
+      "Built the uplift model that doubled marketing incrementality without doubling spend.",
+      "Detected and corrected survivorship bias in the launch dashboard; prefers honest smaller experiments.",
+      "PhD Statistics; BSc Mathematics."
+    ]
+  },
+  {
+    "candidate_id": "carlos-018",
+    "resume": [
+      "Customer Success Lead, Enterprise — 11 yrs retention and expansion.",
+      "Grew a 40%-NRR book to 118% by coaching outcome-selling over renewal motions.",
+      "Maintains pre-emptive outreach cadence; intervenes before accounts escalate.",
+      "CCXP; BA Business Administration."
+    ]
+  },
+  {
+    "candidate_id": "aisha-019",
+    "resume": [
+      "Senior Frontend Engineer, React/TypeScript — 8 yrs design systems and DX.",
+      "Tokenized the design system enabling app-wide dark mode in one sprint.",
+      "Zero cross-browser QA tickets on her features; thorough PR-comment mentorship.",
+      "BS Computer Science."
+    ]
+  },
+  {
+    "candidate_id": "voytek-020",
+    "resume": [
+      "Application Security Engineer — 9 yrs AppSec and threat modeling.",
+      "Caught an auth-bypass the pentest missed and patched it pre-lunch; shifted security left.",
+      "Runs plain-English threat models that unblock product releases.",
+      "OSCP; MEng Information Security."
+    ]
+  },
+  {
+    "candidate_id": "ncole-021",
+    "resume": [
+      "ML Engineer — PhD NLP, 5 yrs retrieval and LLM evals in production.",
+      "Shipped the retrieval pipeline cutting the support bot's hallucinations under 2%.",
+      "Enforces eval-before-feature; built a self-serve fine-tune loop for analysts.",
+      "PhD Computer Science (NLP); BSc Linguistics."
+    ]
+  },
+  {
+    "candidate_id": "ruth-022",
+    "resume": [
+      "Technical Writer / Developer Relations — 10 yrs DX and onboarding content.",
+      "Reduced time-to-first-API-call from 40 to 6 minutes via a rewritten quickstart.",
+      "Established a single changelog customers read for releases.",
+      "MA Technical Communication."
+    ]
+  },
+  {
+    "candidate_id": "jinsoo-023",
+    "resume": [
+      "Revenue Operations Manager — 8 yrs Salesforce CPQ and pipeline hygiene.",
+      "Rebuilt CPQ logic to prevent un-honorable quotes; owns the 'real pipeline' dashboard the CRO trusts.",
+      "Removed 11 manual sales-finance handoffs without disruption.",
+      "Salesforce Administrator; BS Finance."
+    ]
+  },
+  {
+    "candidate_id": "mfischer-024",
+    "resume": [
+      "Clinical Informatics Lead — PhD, RN; 14 yrs EHR and research data.",
+      "Maps messy EHR data into clean cohort models; bridges clinicians and engineers.",
+      "Author of the go-live playbook reused across three department rollouts.",
+      "PhD Nursing Informatics; MSN; BSN."
+    ]
+  },
+  {
+    "candidate_id": "elena-025",
+    "resume": [
+      "Virtual Assistant / Fractional Operations — 6 yrs founder support and inbox ops.",
+      "Runs a founder's operations invisibly at 4 hrs/week; investors assume a chief of staff.",
+      "Authored the inbox/vendor triage SOP two other founders copied verbatim.",
+      "BA English; certified in Notion/ClickUp ops."
+    ]
+  }
+]

@@ -118,5 +118,135 @@
       "Her variance commentary is the deck the CEO reads on the plane.",
       "She'll tell a founder their numbers are wrong, in writing, and be right."
     ]
+  },
+  {
+    "candidate_id": "imran-013",
+    "name": "Dr. Imran Qureshi",
+    "role_target": "Research Scientist, Computational Biology (PhD)",
+    "signals": [
+      "PhD in computational biology; turned a 6-month protein-folding backlog into a 3-week pipeline the lab still runs.",
+      "PI said he's the only postdoc who can explain the model to a clinician without losing the math.",
+      "Reviewers asked for the code; he'd already open-sourced it with a reproducibility README."
+    ]
+  },
+  {
+    "candidate_id": "meilin-014",
+    "name": "Mei Lin Chen",
+    "role_target": "Executive Assistant / Chief of Staff",
+    "signals": [
+      "The founder's calendar was a war zone before she arrived; within a month it looked like an operating room, not a waiting room.",
+      "Execs started cc'ing her on purpose because her one-line summaries were better than the original threads.",
+      "She pre-empts the CEO's travel friction so often he forgets airports are stressful."
+    ]
+  },
+  {
+    "candidate_id": "diego-015",
+    "name": "Diego Montero",
+    "role_target": "DevOps / SRE",
+    "signals": [
+      "Cut pager noise by 80% in a quarter; not by silencing alerts, by fixing the three things that kept waking people up.",
+      "His runbooks are the only ones the on-call actually opens instead of guessing.",
+      "Shipped blue/green deploys to a service that hadn't changed its release path in 4 years, zero downtime."
+    ]
+  },
+  {
+    "candidate_id": "hannah-016",
+    "name": "Hannah Brooks",
+    "role_target": "Product Manager, B2B SaaS",
+    "signals": [
+      "Killed the roadmap pet project in week one; the team thanked her privately and the board thanked her publicly.",
+      "Her PRDs are short enough that engineering reads them before standup, which is apparently rare.",
+      "Closes the loop with churned customers; two of them came back citing 'finally someone listened'."
+    ]
+  },
+  {
+    "candidate_id": "felicity-017",
+    "name": "Dr. Felicity Okonkwo",
+    "role_target": "Data Scientist (PhD, Statistics)",
+    "signals": [
+      "PhD statistician who can ship; built the uplift model that doubled marketing's incrementality without doubling spend.",
+      "Caught a survivorship bias in the launch dashboard that two vendors had missed; rewrote the query in an afternoon.",
+      "Argues for smaller experiments because they're honest, not because they're easy."
+    ]
+  },
+  {
+    "candidate_id": "carlos-018",
+    "name": "Carlos Mendez",
+    "role_target": "Customer Success Lead, Enterprise",
+    "signals": [
+      "Took a 40% NRR book to 118% by teaching the team to sell outcomes, not renewals.",
+      "The accounts he runs don't file escalations because he calls before they know they're worried.",
+      "Sits in on sales pitches uninvited and earns the referral fee by fixing the post-sale handoff."
+    ]
+  },
+  {
+    "candidate_id": "aisha-019",
+    "name": "Aisha Rahman",
+    "role_target": "Frontend Engineer, React/TypeScript",
+    "signals": [
+      "Refactored the design system tokens so the whole app got dark mode in a sprint, not a quarter.",
+      "Her components render identically in Storybook and prod; QA stopped filing cross-browser tickets on her features.",
+      "Mentors via PR comments so thorough the juniors screenshot them as reference."
+    ]
+  },
+  {
+    "candidate_id": "voytek-020",
+    "name": "Wojciech 'Voytek' Kowalski",
+    "role_target": "Security Engineer, AppSec",
+    "signals": [
+      "Found the auth-bypass that the pentester billed two weeks to miss; patched it before lunch.",
+      "Threat models in plain English so product doesn't freeze the release every time he shows up.",
+      "Shifted security left so far that the devs now file their own remediation tickets before he asks."
+    ]
+  },
+  {
+    "candidate_id": "ncole-021",
+    "name": "Dr. Nathan Cole",
+    "role_target": "ML Engineer (PhD, NLP)",
+    "signals": [
+      "PhD in NLP; shipped the retrieval pipeline that cut the support bot's hallucinations to under 2%.",
+      "Insists on evals before features, which is why his models are the ones the company puts in front of customers.",
+      "Rewrote the fine-tune loop so an analyst, not just an engineer, can retarget the model."
+    ]
+  },
+  {
+    "candidate_id": "ruth-022",
+    "name": "Ruth Adeyemi",
+    "role_target": "Technical Writer / DevRel",
+    "signals": [
+      "Her quickstart guide dropped time-to-first-call from 40 minutes to 6; that's the metric she's proudest of.",
+      "Engineers send her their half-written docs knowing she'll return prose, not a cleanup.",
+      "Ran a single well-edited changelog so well that customers started reading releases for fun."
+    ]
+  },
+  {
+    "candidate_id": "jinsoo-023",
+    "name": "Jin-soo Park",
+    "role_target": "Revenue Operations (RevOps)",
+    "signals": [
+      "Rebuilt the Salesforce CPQ logic so reps stopped quoting prices the company couldn't actually honor.",
+      "His dashboards are the ones the CRO opens first, because they show the pipeline that's real, not the pipeline that's pretty.",
+      "Quietly removed 11 manual handoffs between sales and finance; nobody complained because nobody noticed."
+    ]
+  },
+  {
+    "candidate_id": "mfischer-024",
+    "name": "Dr. Marta Fischer",
+    "role_target": "Clinical Informatics (PhD, RN)",
+    "signals": [
+      "RN turned PhD informaticist; the clinicians trust her because she's been on the floor, the engineers trust her because she reads the schema.",
+      "Mapped the EHR data mess into a clean cohort model the research team had been waiting 18 months for.",
+      "Her go-live playbook is the only one the hospital reused across three department rollouts."
+    ]
+  },
+  {
+    "candidate_id": "elena-025",
+    "name": "Elena Sokolova",
+    "role_target": "Virtual Assistant / Fractional Operations",
+    "signals": [
+      "Runs a founder's life so invisibly that investors assume he has a chief of staff; he has Elena, four hours a week.",
+      "Built the vendor and inbox triage SOP that two other founders copied verbatim.",
+      "Turns chaotic inboxes into a Monday briefing so her clients stop living in email."
+    ]
   }
 ]
